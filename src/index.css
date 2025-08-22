@@ -17,7 +17,7 @@
 
 @font-face {
   font-family: roboto;
-  src: url('../public/font/Roboto-VariableFont_wdth\,wght.ttf');
+  src: url('/font/Roboto-VariableFont_wdth\,wght.ttf');
 }
 
 body {

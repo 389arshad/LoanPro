@@ -5,10 +5,7 @@ function NavBar() {
     <div className={styles.navParentDiv}>
       <div className={styles.nav}>
         <div className={styles.iconAndCompNameContainer}>
-          <img
-            src='../../../public/icons/bulb_icon.png'
-            className={styles.img}
-          />
+          <img src='/icons/bulb_icon.png' className={styles.img} />
           <span className={styles.companyName}>LoanPro</span>
         </div>
         <nav>

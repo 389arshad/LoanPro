@@ -1,5 +1,5 @@
 import styles from './Footer.module.css';
-import FooterNavItems from './footerNavItems';
+import FooterNavItems from './FooterNavItems';
 function Footer() {
   return (
     <div className={styles.footer}>

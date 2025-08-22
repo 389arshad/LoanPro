@@ -1,0 +1,32 @@
+.seventySection {
+  background-color: var(--secondSectionBg);
+  padding: 70px 0;
+}
+
+.questionsContainer {
+  width: 980px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.questionsContainer p {
+  width: 730px;
+  font-size: 20px;
+  text-align: center;
+  color: #272727;
+  margin-bottom: 24px;
+  /* flex: 0 0 730px; */
+}
+
+.questionsContainer h1 {
+  font-size: 62px;
+  color: var(--darkGreen);
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+
+.question {
+  flex: 0 0 100%;
+}

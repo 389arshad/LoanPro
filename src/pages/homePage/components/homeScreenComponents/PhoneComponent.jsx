@@ -31,22 +31,13 @@ function PhoneComponent({ wallpaper }) {
           className={`${styles.blackHollow} ${styles[displayOrNotHallowBalck]}`}
         ></div>
         <div className={`${styles.iconsContainer} ${styles[moveToRight]}`}>
-          <img src='../../../../public/icons/signal.png' />
-          <img
-            src='../../../../public/icons/wifi.png'
-            className={styles.leftMargin}
-          />
-          <img
-            src='../../../../public/icons/battery.png'
-            className={styles.leftMargin}
-          />
+          <img src='/icons/signal.png' />
+          <img src='/icons/wifi.png' className={styles.leftMargin} />
+          <img src='/icons/battery.png' className={styles.leftMargin} />
         </div>
       </div>
       <div className={styles[displayPhoneLoanStatus]}>
-        <img
-          src='../../../../public/icons/boxes.png'
-          className={styles.boxIcon}
-        />
+        <img src='/icons/boxes.png' className={styles.boxIcon} />
         <span className={styles.rupees}>&#8377; 500 Cr+</span>
         <span className={styles.status}>Disbursed</span>
       </div>

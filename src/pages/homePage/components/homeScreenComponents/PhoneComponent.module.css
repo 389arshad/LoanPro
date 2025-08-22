@@ -10,24 +10,24 @@
 }
 
 .wallpaper_1 {
-  background-image: url('../../../../public/images/wallpaper-1.jpeg');
+  background-image: url('/images/wallpaper-1.jpeg');
   border: 8px solid black;
 }
 
 .wallpaper_2 {
-  background-image: url('../../../../public/images/wallpaper-2.jpeg');
+  background-image: url('/images/wallpaper-2.jpeg');
 }
 
 .wallpaper_3 {
-  background-image: url('../../../../public/images/wallpaper-3.jpg');
+  background-image: url('/images/wallpaper-3.jpg');
 }
 
 .wallpaper_4 {
-  background-image: url('../../../../public/images/wallpaper-4.jpg');
+  background-image: url('/images/wallpaper-4.jpg');
 }
 
 .wallpaper_5 {
-  background-image: url('../../../../public/images/wallpaper-5.jpg');
+  background-image: url('/images/wallpaper-5.jpg');
 }
 
 .phoneNav {

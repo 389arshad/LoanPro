@@ -25,18 +25,9 @@ function HomeScreenThirdSection() {
         </div>
       </div>
       <div className={styles.photosGrid}>
-        <img
-          src='../../../../public/images/laptop_using.png'
-          className={styles.image_1}
-        />
-        <img
-          src='../../../../public/images/handShaking.png'
-          className={styles.image_2}
-        />
-        <img
-          src='../../../../public/images/money_holding.jpg'
-          className={styles.image_3}
-        />
+        <img src='/images/laptop_using.png' className={styles.image_1} />
+        <img src='/images/handShaking.png' className={styles.image_2} />
+        <img src='/images/money_holding.jpg' className={styles.image_3} />
         <div className={styles.loanPortal}>
           <LoanPortal />
         </div>

@@ -31,7 +31,7 @@
   height: 630px;
   /* background-color: black; */
   margin-left: auto;
-  background-image: url('../../../../public/images/workingOnLaptop.png');
+  background-image: url('/images/workingOnLaptop.png');
   background-position: center;
   background-size: cover;
   border-radius: 20px;

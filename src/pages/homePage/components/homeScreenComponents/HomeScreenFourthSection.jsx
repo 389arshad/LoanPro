@@ -18,7 +18,7 @@ function HomeScreenFourthSection() {
             <span className={styles.percantage}>+50%</span>
           </div>
           <img
-            src='../../../../public/images/graphLine.png'
+            src='/images/graphLine.png'
             alt=''
             className={styles.graphImage}
           />

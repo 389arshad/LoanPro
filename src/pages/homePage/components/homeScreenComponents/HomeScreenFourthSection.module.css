@@ -10,7 +10,7 @@
 .imageContainer {
   width: 420px;
   height: 560px;
-  background-image: url(../../../../public/images/parsel.png);
+  background-image: url(/images/parsel.png);
   background-position: center;
   background-size: cover;
   filter: brightness(0.6);

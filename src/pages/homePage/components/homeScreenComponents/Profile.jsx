@@ -4,11 +4,7 @@ function Profile() {
     <div className={styles.profile}>
       <div className={styles.profileDataContainer}>
         <div className={styles.profileNameContainer}>
-          <img
-            src='../../../../public/images/user-2.jpg'
-            alt=''
-            className={styles.profileImg}
-          />
+          <img src='/images/user-2.jpg' alt='' className={styles.profileImg} />
           <span className={styles.name}>Rahul Verma</span>
           <span className={styles.profession}>Student</span>
         </div>
@@ -19,27 +15,27 @@ function Profile() {
       <div className={styles.profileDescription}>
         <div className={styles.rating}>
           <img
-            src='../../../../public/icons/star.png'
+            src='/icons/star.png'
             alt='star icon'
             className={styles.starIcon}
           />
           <img
-            src='../../../../public/icons/star.png'
+            src='/icons/star.png'
             alt='star icon'
             className={styles.starIcon}
           />
           <img
-            src='../../../../public/icons/star.png'
+            src='/icons/star.png'
             alt='star icon'
             className={styles.starIcon}
           />
           <img
-            src='../../../../public/icons/star.png'
+            src='/icons/star.png'
             alt='star icon'
             className={styles.starIcon}
           />
           <img
-            src='../../../../public/icons/star.png'
+            src='/icons/star.png'
             alt='star icon'
             className={styles.starIcon}
           />
@@ -51,7 +47,7 @@ function Profile() {
         </p>
         <div className={styles.location}>
           <img
-            src='../../../../public/icons/location.png'
+            src='/icons/location.png'
             alt='location icon'
             className={styles.locationIcon}
           />

@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+:root {
+  user-select: none;
+  --primaryColor: #04bf00;
+  --secondrayColor: #4ea62f;
+  --darkGreen: #003601;
+  --secondSectionBg: #eeffed;
+  --btnWhite: #ffffff;
+  --btnGreen: #b0ffaf;
+  --phoneWidth: 280px;
+  --phoneHeight: 560px;
+}
+
+@font-face {
+  font-family: roboto;
+  src: url('../public/font/Roboto-VariableFont_wdth\,wght.ttf');
+}
+
+body {
+  font-family: 'roboto';
+}

@@ -1,12 +1,12 @@
-import Footer from './components/Footer';
-import HeaderHero from './components/HeaderHero';
-import HomeScreenFifthSection from './components/HomeScreenFifthSection';
-import HomeScreenFourthSection from './components/HomeScreenFourthSection';
-import HomeScreenSecondSection from './components/homeScreenSecondSection';
-import HomeScreenSeventhSection from './components/HomeScreenSeventhSection';
-import HomeScreenSixthSection from './components/HomeScreenSixthSection';
-import HomeScreenThirdSection from './components/HomeScreenThirdSection';
-import NavBar from './components/navBar';
+import Footer from './components/homeScreenComponents/Footer';
+import HeaderHero from './components/homeScreenComponents/HeaderHero';
+import HomeScreenFifthSection from './components/homeScreenComponents/HomeScreenFifthSection';
+import HomeScreenFourthSection from './components/homeScreenComponents/HomeScreenFourthSection';
+import HomeScreenSecondSection from './components/homeScreenComponents/HomeScreenSecondSection';
+import HomeScreenSeventhSection from './components/homeScreenComponents/HomeScreenSeventhSection';
+import HomeScreenSixthSection from './components/homeScreenComponents/HomeScreenSixthSection';
+import HomeScreenThirdSection from './components/homeScreenComponents/HomeScreenThirdSection';
+import NavBar from './components/homeScreenComponents/navBar';
 
 function HomePage() {
   return (

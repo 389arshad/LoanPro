@@ -21,7 +21,7 @@ function LoanPortal() {
       <div className={styles.userListItemContainer}>
         <UserListItem
           image='1'
-          name='Rahul verma'
+          name='Rani verma'
           position='Supervisor'
           status='Funded'
         />
@@ -37,7 +37,7 @@ function LoanPortal() {
       <div className={styles.userListItemContainer}>
         <UserListItem
           image='3'
-          name='Takesh Patel'
+          name='Soni Patel'
           position='Loader'
           status='Application Received'
         />

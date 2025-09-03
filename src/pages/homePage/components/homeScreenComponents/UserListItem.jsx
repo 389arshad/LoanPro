@@ -4,7 +4,7 @@ function UserListItem({ image, name, status, position }) {
     <div className={styles.userListContainer}>
       <div className={styles.userImageAndNameContainer}>
         <img
-          src={`../../../../public/images/loanPortalImg_${image}.jpg`}
+          src={`/images/loanPortalImg_${image}.jpg`}
           className={styles.image}
         />
         <div className={styles.nameContainer}>

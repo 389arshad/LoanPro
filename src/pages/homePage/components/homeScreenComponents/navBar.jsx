@@ -1,6 +1,6 @@
 import styles from './navBar.module.css';
 
-function NavBar() {
+function NavBar({ setIsLoginVisible }) {
   return (
     <div className={styles.navParentDiv}>
       <div className={styles.nav}>
@@ -17,7 +17,10 @@ function NavBar() {
           </ul>
         </nav>
         <div className={styles.LogRegBtnContainer}>
-          <div className={styles.login}>
+          <div
+            className={styles.login}
+            onClick={() => setIsLoginVisible((e) => !e)}
+          >
             Login <span className={styles.arrowStyle}>&rarr;</span>
           </div>
           <div className={styles.registerbtn}>Register Now</div>

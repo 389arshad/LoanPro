@@ -1,0 +1,135 @@
+.backgroundForLoginForm {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.533);
+  z-index: 999;
+}
+
+.loginFormContainer {
+  padding: 30px 30px;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  background-color: white;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  align-items: center;
+  border-radius: 15px;
+}
+
+.or {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  column-gap: 4px;
+  margin: 10px 0;
+}
+
+.or span {
+  height: 1px;
+  background-color: rgb(222, 219, 219);
+  width: 50%;
+  display: inline-block;
+}
+
+.or p {
+  color: rgb(222, 219, 219);
+}
+
+.iconSize {
+  width: 20px;
+  height: 20px;
+}
+
+.flexContainer {
+  padding: 6px 10px;
+  display: flex;
+  background-color: #eeeaea;
+  width: 280px;
+  align-items: center;
+  column-gap: 6px;
+  justify-content: center;
+  border-radius: 8px;
+  color: black;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.flexContainer p {
+  font-size: 14px;
+}
+
+.flexforHeading {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.paragraph {
+  color: rgb(106, 105, 105);
+  margin-bottom: 14px;
+}
+
+.formInputFieldContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.formInputFieldContainer input {
+  padding: 6px 8px;
+  width: 100%;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid rgb(106, 105, 105);
+}
+
+.formInputFieldContainer input:focus {
+  outline: 2px solid var(--primaryColor);
+}
+
+.formInputFieldContainer label {
+  color: rgb(106, 105, 105);
+  margin-bottom: 8px;
+}
+
+form {
+  width: 100%;
+}
+
+form p {
+  font-size: 12px;
+  color: red;
+  text-align: right;
+  margin-top: -4px;
+  margin-bottom: 12px;
+}
+
+.signBtn {
+  width: 100%;
+  font-size: 14px;
+  padding: 8px;
+  background-color: var(--primaryColor);
+  color: white;
+  border: none;
+  border-radius: 20px;
+}
+
+.registerHereContainer {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  column-gap: 6px;
+}
+
+.registerHereContainer p {
+  color: rgb(106, 105, 105);
+  font-size: 12px;
+}
+
+.registerHereContainer span {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--primaryColor);
+}

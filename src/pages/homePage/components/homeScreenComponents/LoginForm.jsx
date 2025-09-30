@@ -1,13 +1,16 @@
 import { useRef } from 'react';
 import styles from './LoginForm.module.css';
-
-function LoginForm({ setIsLoginVisible }) {
+import LoginResetPageButton from './LoginResetPageButton';
+function LoginForm({
+  setIsLoginVisible,
+  setIsRegistrationPageVisible,
+  setShowRegsitrationOption,
+}) {
   const childElementLoginForm = useRef({});
 
   const handleParenElementClickToCloseTheLogin = (e) => {
     if (!childElementLoginForm.current.contains(e.target))
       setIsLoginVisible(false);
-    console.log(e.target, childElementLoginForm.current.target);
   };
 
   return (
@@ -52,17 +55,34 @@ function LoginForm({ setIsLoginVisible }) {
             <label>Password</label>
             <input type='password' required placeholder='Password' />
           </div>
-          <p>Forgot password?</p>
+          <p
+            onClick={() => {
+              setIsRegistrationPageVisible(true);
+              setIsLoginVisible(false);
+            }}
+          >
+            Forgot password?
+          </p>
           <button
             className={styles.signBtn}
-            onClick={() => setIsLoginVisible(false)}
+            onClick={() => {
+              setIsLoginVisible(false);
+            }}
           >
             Sign in
           </button>
+          ;
         </form>
         <div className={styles.registerHereContainer}>
           <p>Don't have an acount yet?</p>
-          <span>Register here</span>
+          <span
+            onClick={() => {
+              setShowRegsitrationOption(true);
+              setIsLoginVisible(false);
+            }}
+          >
+            Register here
+          </span>
         </div>
       </div>
     </div>

@@ -67,6 +67,16 @@
   margin-bottom: 10px;
 }
 
+.flexforHeading h2 {
+  font-size: 18px;
+  margin-left: 2px;
+}
+
+.flexforHeading img {
+  width: 20px;
+  height: 24px;
+}
+
 .paragraph {
   color: rgb(106, 105, 105);
   margin-bottom: 14px;
@@ -132,4 +142,14 @@ form p {
   font-size: 14px;
   font-weight: 500;
   color: var(--primaryColor);
+}
+
+.signBtn {
+  width: 100%;
+  font-size: 14px;
+  padding: 8px;
+  background-color: var(--primaryColor);
+  color: white;
+  border: none;
+  border-radius: 20px;
 }

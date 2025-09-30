@@ -9,22 +9,85 @@ import HomeScreenSixthSection from './components/homeScreenComponents/HomeScreen
 import HomeScreenThirdSection from './components/homeScreenComponents/HomeScreenThirdSection';
 import LoginForm from './components/homeScreenComponents/LoginForm';
 import NavBar from './components/homeScreenComponents/navBar';
-
+import PasswordResetForm from './components/homeScreenComponents/PasswordResetForm';
+import RegisterOptionPage from './components/homeScreenComponents/RegisterOptionPage';
+import LoanProviderRegistrationPage from './components/homeScreenComponents/LoanProviderRegistrationPage';
+import LoanSeekerRegistrationPage from './components/homeScreenComponents/LoanSeekerRegistrationPage';
 function HomePage() {
   const [isLoginVisible, setIsLoginVisible] = useState(false);
+  const [isRegistrationPageVisible, setIsRegistrationPageVisible] =
+    useState(false);
 
+  const [showRegsitrationOption, setShowRegsitrationOption] = useState(false);
+  const [
+    showLoanProviderRegistrationPage,
+    setShowLoanProviderRegistrationPage,
+  ] = useState(false);
+
+  const [showLoanSeekerRegistrationPage, setShowLoanSeekerRegistrationPage] =
+    useState(false);
   useEffect(() => {
-    if (isLoginVisible) {
+    if (
+      isLoginVisible ||
+      isRegistrationPageVisible ||
+      showRegsitrationOption ||
+      showLoanProviderRegistrationPage ||
+      showLoanSeekerRegistrationPage
+    ) {
       document.body.style.overflow = 'hidden';
     } else {
       document.body.style.overflow = '';
     }
-  }, [isLoginVisible]);
+  }, [
+    isLoginVisible,
+    isRegistrationPageVisible,
+    showRegsitrationOption,
+    showLoanProviderRegistrationPage,
+    showLoanSeekerRegistrationPage,
+  ]);
 
   return (
     <>
-      {isLoginVisible && <LoginForm setIsLoginVisible={setIsLoginVisible} />}
-      <NavBar setIsLoginVisible={setIsLoginVisible} />
+      {isLoginVisible && (
+        <LoginForm
+          setIsLoginVisible={setIsLoginVisible}
+          setIsRegistrationPageVisible={setIsRegistrationPageVisible}
+          setShowRegsitrationOption={setShowRegsitrationOption}
+        />
+      )}
+      {isRegistrationPageVisible && (
+        <PasswordResetForm
+          setIsRegistrationPageVisible={setIsRegistrationPageVisible}
+        />
+      )}
+      {showRegsitrationOption && (
+        <RegisterOptionPage
+          setShowRegsitrationOption={setShowRegsitrationOption}
+          setIsLoginVisible={setIsLoginVisible}
+          setShowLoanProviderRegistrationPage={
+            setShowLoanProviderRegistrationPage
+          }
+          setShowLoanSeekerRegistrationPage={setShowLoanSeekerRegistrationPage}
+        />
+      )}
+      {showLoanProviderRegistrationPage && (
+        <LoanProviderRegistrationPage
+          setIsLoginVisible={setIsLoginVisible}
+          setShowLoanProviderRegistrationPage={
+            setShowLoanProviderRegistrationPage
+          }
+        />
+      )}
+      {showLoanSeekerRegistrationPage && (
+        <LoanSeekerRegistrationPage
+          setIsLoginVisible={setIsLoginVisible}
+          setShowLoanSeekerRegistrationPage={setShowLoanSeekerRegistrationPage}
+        />
+      )}
+      <NavBar
+        setIsLoginVisible={setIsLoginVisible}
+        setShowRegsitrationOption={setShowRegsitrationOption}
+      />
       <HeaderHero />
       <HomeScreenSecondSection />
       <HomeScreenThirdSection />

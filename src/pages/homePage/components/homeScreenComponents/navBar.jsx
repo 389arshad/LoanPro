@@ -1,6 +1,6 @@
 import styles from './navBar.module.css';
 
-function NavBar({ setIsLoginVisible }) {
+function NavBar({ setIsLoginVisible, setShowRegsitrationOption }) {
   return (
     <div className={styles.navParentDiv}>
       <div className={styles.nav}>
@@ -23,7 +23,12 @@ function NavBar({ setIsLoginVisible }) {
           >
             Login <span className={styles.arrowStyle}>&rarr;</span>
           </div>
-          <div className={styles.registerbtn}>Register Now</div>
+          <div
+            className={styles.registerbtn}
+            onClick={() => setShowRegsitrationOption(true)}
+          >
+            Register Now
+          </div>
         </div>
       </div>
     </div>

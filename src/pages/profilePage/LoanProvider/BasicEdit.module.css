@@ -1,0 +1,76 @@
+.profileImageResetConatainer {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+  margin-bottom: 18px;
+}
+
+.profileImageResetConatainer img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  margin-right: 14px;
+}
+
+.profileImageResetConatainer button {
+  padding: 10px 24px;
+  text-align: center;
+  color: #35323c;
+  border-radius: 20px;
+  border: 0.5px solid rgb(160, 157, 157);
+  background-color: white;
+  margin-right: 10px;
+}
+
+.activeBtn {
+  color: white;
+  background-color: var(--primaryColor);
+  border: none;
+}
+
+.inputFieldAndLabelConatiner {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+  margin-bottom: 14px;
+}
+
+.inputFieldAndLabelConatiner input {
+  padding: 10px 10px;
+  outline: 0.3px solid rgb(159, 155, 155);
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.inputFieldAndLabelConatiner input:focus {
+  outline: 2px solid var(--primaryColor);
+}
+
+.inputFieldAndLabelConatiner label {
+  color: rgb(59, 58, 58);
+}
+
+.bio {
+  padding: 10px 10px;
+  outline: 0.3px solid rgb(159, 155, 155);
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.bio:focus {
+  outline: 2px solid var(--primaryColor);
+}
+
+.plusBtn img {
+  width: 12px;
+  height: 12px;
+  margin-right: 8px;
+}
+
+.plusBtn {
+  display: flex;
+  align-items: center;
+  /* column-gap: 4px; */
+}

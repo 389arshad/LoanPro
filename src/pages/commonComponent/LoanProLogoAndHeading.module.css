@@ -1,0 +1,15 @@
+.flexforHeading {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.flexforHeading h2 {
+  font-size: 18px;
+  margin-left: 2px;
+}
+
+.flexforHeading img {
+  width: 20px;
+  height: 24px;
+}

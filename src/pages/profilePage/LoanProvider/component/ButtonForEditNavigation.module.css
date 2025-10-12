@@ -1,0 +1,14 @@
+.btn {
+  padding: 10px 24px;
+  text-align: center;
+  color: #35323c;
+  border-radius: 20px;
+  border: 0.5px solid rgb(160, 157, 157);
+  margin-bottom: 14px;
+}
+
+.btnActive {
+  color: white;
+  background-color: var(--primaryColor);
+  border: none;
+}

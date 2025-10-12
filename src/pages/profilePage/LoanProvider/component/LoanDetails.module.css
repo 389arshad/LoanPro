@@ -1,0 +1,23 @@
+.loanDetailsContainer {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.loanDetailsContainer h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.loanDetails {
+  display: flex;
+  padding: 8px 8px;
+  border: 0.3px solid rgb(159, 155, 155);
+  width: 350px;
+  border-radius: 10px;
+}
+
+.loanDetails div {
+  flex: 1;
+  text-align: center;
+}

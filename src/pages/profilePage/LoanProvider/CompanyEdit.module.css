@@ -1,0 +1,30 @@
+.inputFieldAndLabelConatiner {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+  margin-bottom: 14px;
+}
+
+.companyDetailsForm {
+  margin-top: 14px;
+}
+
+.inputFieldAndLabelConatiner input {
+  padding: 10px 10px;
+  outline: 0.3px solid rgb(159, 155, 155);
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.inputFieldAndLabelConatiner input:focus {
+  outline: 2px solid var(--primaryColor);
+}
+
+.inputFieldAndLabelConatiner label {
+  color: rgb(59, 58, 58);
+}
+
+.companyEditContainer {
+  width: 350px;
+}

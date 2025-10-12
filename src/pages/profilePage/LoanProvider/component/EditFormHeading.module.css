@@ -1,0 +1,21 @@
+.headingContainer {
+  display: flex;
+  align-items: center;
+  height: fit-content;
+  column-gap: 4px;
+  margin-bottom: 16px;
+}
+
+.headingContainer span {
+  width: 8px;
+  height: 24px;
+  border-radius: 3px;
+  background-color: var(--primaryColor);
+  display: block;
+  /* align-self: flex-end; */
+}
+
+.headingContainer h3 {
+  line-height: 1;
+  /* align-self: flex-end; */
+}

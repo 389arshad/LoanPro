@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import styles from './LoanProviderRegistrationPage.module.css';
+import LoanProLogoAndHeading from '../../../commonComponent/LoanProLogoAndHeading';
 function LoanProviderRegistrationPage({
   setIsLoginVisible,
   setShowLoanProviderRegistrationPage,
@@ -30,10 +31,7 @@ function LoanProviderRegistrationPage({
       onClick={closeOnClick}
     >
       <div className={styles.registrationPageContainer} ref={registPage}>
-        <div className={styles.flexforHeading}>
-          <img src='./icons/bulb_icon.png' alt='bulb icon' />
-          <h2>LoanPro</h2>
-        </div>
+        <LoanProLogoAndHeading />
         <p className={styles.paragraph}>Join us as a trusted loan provider</p>
         <form>
           <div className={styles.inputAndIconsContainer}>

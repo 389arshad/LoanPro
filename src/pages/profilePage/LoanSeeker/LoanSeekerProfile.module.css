@@ -1,0 +1,130 @@
+.seekerHeader {
+  background-color: var(--secondSectionBg);
+  padding: 30px 40px;
+  position: relative;
+  height: 280px;
+}
+
+.headingContainer {
+  max-width: 650px;
+  position: absolute;
+  right: 180px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.headingContainer h1 {
+  font-weight: 600;
+  font-size: 48px;
+  color: var(--darkGreen);
+}
+
+.userImage {
+  width: 158px;
+  height: 158px;
+  border-radius: 50%;
+  position: absolute;
+  top: 100%;
+  left: 160px;
+  transform: translateY(-50%);
+  border: 8px solid white;
+}
+
+.iconAndName {
+  position: absolute;
+  top: 70px;
+  left: 80px;
+}
+
+.btn {
+  padding: 10px 20px;
+  color: white;
+  background-color: var(--primaryColor);
+  border-radius: 20px;
+  justify-self: flex-start;
+  text-transform: capitalize;
+}
+
+.btnAndIconContainer {
+  display: flex;
+  margin-top: 12px;
+  align-items: center;
+}
+
+.penIcon {
+  width: 24px;
+  height: 24px;
+  margin-left: 14px;
+  /* padding: 6px; */
+  /* outline: 0.5px solid black; */
+  /* border-radius: 100px; */
+}
+
+.loanSeekerDetailsContainer {
+  max-width: 80%;
+  display: flex;
+  margin: 100px auto;
+}
+
+.personalDetailsContainer {
+  margin-left: auto;
+}
+
+.personalDetailsContainer h3 {
+  font-size: 24px;
+  font-weight: 400;
+  color: rgb(191, 189, 189);
+  margin-bottom: 10px;
+}
+
+.personalDetails {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.personalDetails div {
+  display: flex;
+  flex-direction: row;
+  margin-right: 10px;
+}
+
+.span {
+  color: rgb(191, 189, 189);
+}
+
+.loanPup {
+  display: flex;
+}
+
+.loanPup span {
+  color: rgb(191, 189, 189);
+}
+
+.moreDetails {
+  color: var(--primaryColor);
+}
+
+.locIcon {
+  width: 20px;
+  height: 20px;
+  margin-right: 4px;
+}
+
+.seekerName {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.locationContainer {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.locationContainer p {
+  color: rgb(158, 154, 154);
+}
+
+.intent {
+  color: rgb(158, 154, 154);
+}

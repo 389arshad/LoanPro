@@ -5,6 +5,8 @@ function ButtonForEditNavigation({
   setActiveBtn,
   children,
 }) {
+  console.log(btnNum, activeBtn);
+
   const isWorking = btnNum === activeBtn;
   const btnStyle = isWorking ? 'btnActive' : '';
   return (

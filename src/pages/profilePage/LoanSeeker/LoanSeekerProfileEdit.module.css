@@ -1,0 +1,16 @@
+.editProfileContainer {
+  max-width: fit-content;
+  margin: 80px auto;
+}
+
+.btnAndEditDetailsFormContainere {
+  display: flex;
+}
+
+.btnContainer {
+  margin-right: 20px;
+}
+
+.removeUnderline {
+  text-decoration: none;
+}

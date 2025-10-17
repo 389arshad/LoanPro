@@ -15,6 +15,9 @@ import LoanSeekerBasciEdit from './pages/profilePage/LoanSeeker/LoanSeekerBasicE
 import LoanSeekerEmploymentAndIncome from './pages/profilePage/LoanSeeker/LoanSeekerEmploymentAndIncome';
 import LoanSeekerResidentDetails from './pages/profilePage/LoanSeeker/LoanSeekerResidentDetails';
 import LoanSeekerLoanHistory from './pages/profilePage/LoanSeeker/LoanSeekerLoanHistory';
+const LoanSearchPage = lazy(
+  () => import('./pages/profilePage/LoanSeeker/LoanSearchPage')
+);
 const LoanSeekerProfile = lazy(
   () => import('./pages/profilePage/LoanSeeker/LoanSeekerProfile')
 );
@@ -92,6 +95,10 @@ const router = createBrowserRouter([
         element: <LoanSeekerLoanHistory />,
       },
     ],
+  },
+  {
+    path: '/loanSearch',
+    element: <LoanSearchPage />,
   },
 ]);
 

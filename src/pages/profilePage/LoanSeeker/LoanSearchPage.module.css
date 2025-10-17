@@ -1,0 +1,68 @@
+.searchPageContainer {
+  padding: 58px 80px;
+}
+
+.headingContainer h1 {
+  color: var(--darkGreen);
+  font-size: 44px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.headingContainer p {
+  color: rgb(92, 89, 89);
+}
+
+.searchInputFieldContainer {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  padding-bottom: 15px;
+  background-color: #b0ffaf29;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: 1px solid #91c090b3;
+}
+
+.inputFieldAndIconContainer {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.inputFieldAndIconContainer img {
+  width: 22px;
+  height: 22px;
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.inputFieldAndIconContainer input {
+  font-size: 16px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: rgba(206, 203, 203, 0.49);
+  border-radius: 7px;
+  padding-left: 32px;
+}
+
+.inputFieldAndIconContainer input:focus {
+  outline: 1px solid #b0ffaf86;
+}
+
+.categroyContainer {
+  display: flex;
+  column-gap: 30px;
+}
+
+.loanProviderListContainer {
+  margin-top: 24px;
+}
+
+.loanProviderListContainer h5 {
+  font-size: 18px;
+  color: rgb(78, 76, 76);
+  font-weight: 300;
+}

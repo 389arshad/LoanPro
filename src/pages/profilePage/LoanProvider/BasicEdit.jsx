@@ -5,9 +5,9 @@ function BasicEdit() {
     <div>
       <EditFormHeading>Edit Your Profile</EditFormHeading>
       <div className={styles.profileImageResetConatainer}>
-        <img src='../../../../public/images/user-1.jpg' alt='' />
+        <img src='./images/user-1.jpg' alt='' />
         <button className={styles.plusBtn}>
-          <img src='../../../../public/icons/plus.png' alt='' />
+          <img src='./icons/plus.png' alt='' />
           Upload new picture
         </button>
         <button>remove</button>

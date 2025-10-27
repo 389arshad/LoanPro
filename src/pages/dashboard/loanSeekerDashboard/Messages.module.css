@@ -1,0 +1,46 @@
+.messageContainer {
+  padding: 40px 70px;
+}
+
+.messageContainer h2 {
+  color: var(--darkGreen);
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.messageContainer p {
+  color: gray;
+  font-weight: 500;
+}
+
+.messageBox {
+  margin-top: 20px;
+  padding: 20px 60px;
+  border: 1px solid gray;
+  border-radius: 20px;
+}
+
+.messageHeader {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+}
+
+.messageHeader img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+}
+
+/* .message div::before {
+  content: '';
+  position: absolute;
+  left: -10px;
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border-top: 10px solid #cfffd7;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  transform: rotate(270deg);
+} */

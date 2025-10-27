@@ -1,0 +1,354 @@
+.overViewDetailsContainer {
+  padding: 40px;
+}
+
+.overViewHeadingContainer {
+  display: flex;
+  align-items: center;
+}
+
+.headingAndParagraphContainer h1 {
+  text-transform: capitalize;
+  color: var(--darkGreen);
+}
+
+.headingAndParagraphContainer p {
+  color: rgb(66, 65, 65);
+  font-weight: 300;
+}
+
+.btnForViewProvider {
+  padding: 8px 12px;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  width: max-content;
+  border-radius: 20px;
+  margin-left: auto;
+}
+
+.btnForViewProvider img {
+  width: 20px;
+  height: 20px;
+  margin-right: 6px;
+}
+.btnForViewProvider p {
+  font-weight: 600;
+  text-transform: capitalize;
+  color: var(--darkGreen);
+  font-size: 18px;
+}
+
+.previousLoanPayIndicator {
+  padding: 16px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  display: flex;
+  margin-top: 16px;
+}
+
+.previousLoanPayIndicator p {
+  width: 40%;
+  color: red;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.previousLoanPayIndicator img {
+  width: 24px;
+  height: 24px;
+  margin-left: auto;
+}
+
+.loanStatusContainer {
+  margin-top: 16px;
+  display: flex;
+  column-gap: 20px;
+  flex-wrap: wrap;
+}
+
+.mainOVerviewContentContainer {
+  margin-top: 20px;
+  display: flex;
+  column-gap: 20px;
+}
+
+.mainLoanStatusContainer {
+  border: 1px solid gray;
+  padding: 16px;
+  border-radius: 14px;
+  width: 750px;
+}
+
+.headingConatiner {
+  display: flex;
+  align-items: center;
+}
+
+.headingConatiner h3 {
+  text-transform: capitalize;
+  color: black;
+  font-weight: 400;
+}
+.headingConatiner img {
+  width: 18px;
+  height: 18px;
+  margin-right: 4px;
+}
+
+.loanStatusAndOtherLoanDetailsContainer {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.loanStatusAndOtherLoanDetailsContainer img {
+  width: 20px;
+  height: 20px;
+}
+
+.moveIconToRight {
+  margin-left: auto;
+  margin-right: 16px;
+}
+
+.loanId {
+  margin-left: 16px;
+  padding: 6px 12px;
+  border: 1px solid gray;
+  color: gray;
+  border-radius: 20px;
+}
+
+.loanDetailsContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 14px;
+}
+
+.loanDetailsContainer div {
+  flex: 1;
+}
+
+.loanDetailsContainer h4 {
+  font-weight: 300;
+  text-transform: capitalize;
+}
+
+.loanDetailsContainer p {
+  text-transform: capitalize;
+  font-size: 18px;
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+.paymentInfoHeading {
+  margin-top: 14px;
+  text-transform: capitalize;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: -8px;
+}
+
+.loanPaymentRemainigStatus {
+  display: flex;
+  flex-direction: column;
+  margin-top: 12px;
+}
+
+.loanProgressStatus {
+  display: flex;
+}
+
+.loanProgressStatus h4 {
+  color: gray;
+  font-weight: 400;
+}
+
+.loanProgressStatus h4:last-child {
+  margin-left: auto;
+}
+
+.loanAmountPercStatus {
+  display: flex;
+  margin-top: 10px;
+}
+
+.loanAmountPercStatus span {
+  display: block;
+  flex: 1;
+  height: 8px;
+}
+
+.spanBgColorForPercantageShowUp {
+  background-color: var(--darkGreen);
+}
+
+.spanBgColorForPercantageShowUpRemaining {
+  background-color: gray;
+}
+
+.loanAmountPercStatus span:last-child {
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.loanAmountPercStatus span:first-child {
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+  column-gap: 10px;
+}
+
+.btn button {
+  padding: 8px;
+  text-transform: capitalize;
+  text-align: center;
+  flex: 1;
+  font-size: 18px;
+  border-radius: 20px;
+  border: none;
+}
+
+.btn button:first-child {
+  background-color: var(--darkGreen);
+  color: white;
+  /* font-weight: 00; */
+}
+
+.btn button:last-child {
+  background-color: white;
+  color: var(--darkGreen);
+  border: 1px solid var(--darkGreen);
+  font-weight: 600;
+}
+
+.previousLoanStatus {
+  margin-top: 20px;
+  padding: 16px 10px;
+  border: 1px solid gray;
+  border-radius: 12px;
+  width: 750px;
+}
+
+.previousLoanStatus h3 {
+  text-transform: capitalize;
+  color: gray;
+  font-weight: 400;
+}
+.previousLoanStatusContainer {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.previousLoanAmountContainer h4 {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 3px;
+}
+
+.previousLoanAmountContainer p {
+  color: gray;
+  font-weight: 400;
+}
+
+.previousPaidDateContainer {
+  margin-left: auto;
+}
+
+.paidDate {
+  color: gray;
+  font-weight: 400;
+  margin-top: 3px;
+}
+
+.notificationAndMessageContainer {
+  flex: 1;
+}
+
+.notificationDetailsContainer {
+  padding: 16px;
+  border: 1px solid gray;
+  border-radius: 12px;
+}
+
+.notificationDetailsHeading {
+  display: flex;
+  align-items: center;
+}
+
+.notificationDetailsHeading h4 {
+  font-size: 18px;
+  font-weight: 400;
+  margin-right: auto;
+  margin-left: 6px;
+}
+.notificationDetailsHeading img {
+  width: 20px;
+  height: 20px;
+}
+
+.allNotifiHead {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.messageDetailsContainer {
+  padding: 16px;
+  border: 1px solid gray;
+  border-radius: 12px;
+  margin-top: 16px;
+}
+
+.messageDetailsHeading {
+  display: flex;
+}
+.messageDetailsHeading img {
+  width: 20px;
+  height: 20px;
+}
+
+.messageDetailsHeading h4 {
+  font-size: 18px;
+  font-weight: 400;
+  margin-right: auto;
+  margin-left: 6px;
+}
+
+.messageContainer {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 10px;
+  margin-top: 14px;
+}
+
+.messageContainer img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.message h5 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.message span {
+  font-size: 12px;
+  color: gray;
+}
+
+.message p {
+  font-size: 12px;
+  color: gray;
+  margin-top: 4px;
+}

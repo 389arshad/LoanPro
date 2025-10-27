@@ -1,0 +1,43 @@
+.notificationMessageContainer {
+  padding: 8px;
+  border: 1px solid gray;
+  background-color: #f5f3f3;
+  border-radius: 10px;
+  margin-top: 14px;
+}
+
+.notificationMessageContainer p {
+  margin-left: 16px;
+  color: gray;
+  font-weight: 400;
+}
+
+.messageContainer {
+  display: flex;
+  align-items: center;
+  column-gap: 6px;
+}
+
+.messageContainer h5 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.messageContainer span {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.notfiColor-1 {
+  background-color: var(--primaryColor);
+}
+
+.notfiColor-2 {
+  background-color: var(--statusColorBlue);
+}
+
+.notfiColor-3 {
+  background-color: red;
+}

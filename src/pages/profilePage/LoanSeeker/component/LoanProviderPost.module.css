@@ -1,0 +1,121 @@
+.postDetailsContainer {
+  display: flex;
+  column-gap: 14px;
+}
+
+.companyIcon {
+  font-size: 18px;
+  font-weight: 700;
+  padding: 8px;
+  background-color: rgb(210, 207, 207);
+  align-self: flex-start;
+  border-radius: 50%;
+}
+
+.loanPostContainer {
+  padding: 26px;
+  border: 1px solid gray;
+  width: 400px;
+  border-radius: 15px;
+}
+
+.postHeading {
+  display: flex;
+  align-items: center;
+  column-gap: 4px;
+}
+
+.postHeading h4 {
+  font-size: 18px;
+  text-transform: capitalize;
+}
+
+.postDescription {
+  font-size: 14px;
+  color: rgb(149, 147, 147);
+  margin-top: 8px;
+  margin-bottom: 14px;
+}
+
+.interestAndTimeDetails {
+  display: flex;
+  margin-bottom: 14px;
+}
+
+.interestAndTimeDetails p {
+  text-transform: capitalize;
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 2px;
+}
+
+.interestAndTimeDetails span {
+  color: var(--primaryColor);
+}
+
+.interestAndTimeDetails div:last-child {
+  margin-left: auto;
+}
+
+.loanAmountAndApprovalDetails {
+  display: flex;
+  margin-bottom: 14px;
+}
+
+.loanAmountAndApprovalDetails p {
+  text-transform: capitalize;
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 2px;
+}
+
+.loanAmountAndApprovalDetails span {
+  font-weight: 300;
+}
+
+.loanAmountAndApprovalDetails div:last-child {
+  margin-left: auto;
+}
+
+.keyFeatures {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.keyFeatures h4 {
+  margin-bottom: 10px;
+  text-transform: capitalize;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.keyFeatures div {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 6px;
+  column-gap: 4px;
+}
+
+.stylingCreditScoreAndIncomeContainer {
+  display: flex;
+  margin-top: 6px;
+}
+
+.stylingCreditScoreAndIncomeContainer p {
+  text-transform: capitalize;
+  color: rgb(114, 114, 114);
+  font-size: 14px;
+}
+
+.stylingCreditScoreAndIncomeContainer span {
+  margin-left: auto;
+  color: rgb(114, 114, 114);
+  font-size: 14px;
+}
+
+.requHeading {
+  text-transform: capitalize;
+  font-size: 18px;
+  font-weight: 400;
+}

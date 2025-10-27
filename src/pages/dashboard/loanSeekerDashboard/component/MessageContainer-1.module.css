@@ -1,0 +1,49 @@
+.message {
+  display: grid;
+  column-gap: 8px;
+  grid-template-columns: max-content repeat(4, 1fr) 20px;
+  margin-top: 26px;
+  position: relative;
+}
+
+.messageReceive {
+  direction: rtl;
+}
+
+.message img {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  align-self: flex-end;
+}
+
+.messageContainer {
+  /* width: 70%; */
+  transform: translateY(-8px);
+  padding: 12px;
+  background-color: #cfffd7;
+  border-radius: 10px;
+  grid-column: 2/5;
+  font-size: 14px;
+  font-weight: 400;
+  border-bottom-left-radius: 0;
+  margin-bottom: 10px;
+}
+
+.messageContainer::after {
+  content: '';
+  width: 12px;
+  height: 10px;
+  background-color: #cfffd7;
+  position: absolute;
+  left: 0;
+  bottom: 0px;
+  transform: translateY(100%);
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.messageContainer p {
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 6px;
+}

@@ -1,0 +1,54 @@
+.mainStatusContainer {
+  border: 1px solid gray;
+  width: max-content;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.34);
+}
+
+.statusContainer {
+  display: flex;
+  text-transform: capitalize;
+  align-items: center;
+  column-gap: 60px;
+  margin-bottom: 10px;
+}
+
+.statusContainer h5 {
+  font-weight: 400;
+}
+
+.statusContainer p {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.statusContainer img {
+  margin-left: auto;
+  width: 28px;
+  height: 28px;
+  padding: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.252);
+  border-radius: 4px;
+}
+
+.statusImgBgColor-1 {
+  background-color: #93c2fc69;
+}
+
+.statusImgBgColor-2 {
+  background-color: var(--btnGreen);
+}
+
+.secondStatusContainer {
+  font-size: 14px;
+  display: flex;
+}
+
+.applyColorOnSecondStatusContainerText-1 {
+  color: var(--primaryColor);
+}
+
+.applyColorOnSecondStatusContainerText-2 {
+  color: black;
+}

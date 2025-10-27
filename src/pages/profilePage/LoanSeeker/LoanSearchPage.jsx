@@ -1,4 +1,5 @@
 import LoanProHeadingAndIcon from '../component/LoanProHeadingAndIcon';
+import LoanProviderPost from './component/LoanProviderPost';
 import LoanSearchCategory from './component/LoanSearchCategory';
 import styles from './LoanSearchPage.module.css';
 function LoanSeekerPage() {
@@ -26,7 +27,12 @@ function LoanSeekerPage() {
       </div>
       <div className={styles.loanProviderListContainer}>
         <h5 className={styles.heading5}>Showing 3 loan Providers</h5>
-        <div></div>
+        <div className={styles.loanPostContainer}>
+          <LoanProviderPost />
+          <LoanProviderPost />
+          <LoanProviderPost />
+          <LoanProviderPost />
+        </div>
       </div>
     </div>
   );

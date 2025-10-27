@@ -1,0 +1,49 @@
+.documentContainer {
+  margin: 90px 60px;
+  border: 1px solid gray;
+  padding: 60px;
+  border-radius: 10px;
+}
+
+.container {
+  border: 1px solid gray;
+  width: max-content;
+  margin: 0 auto;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.mainDocument h3 {
+  text-transform: capitalize;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.mainDocument p {
+  margin-top: 10px;
+  color: gray;
+  font-weight: 300;
+}
+
+.btnContainer {
+  display: flex;
+  margin-top: 12px;
+}
+
+.btnContainer button:first-child {
+  margin-left: auto;
+}
+
+.btnContainer button {
+  padding: 4px 8px;
+  background-color: white;
+  border: 1px solid gray;
+  text-transform: capitalize;
+  border-radius: 20px;
+}
+
+.btnContainer button:last-child {
+  margin-left: 8px;
+  color: white;
+  background-color: var(--darkGreen);
+}

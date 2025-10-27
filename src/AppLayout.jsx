@@ -15,6 +15,17 @@ import LoanSeekerBasciEdit from './pages/profilePage/LoanSeeker/LoanSeekerBasicE
 import LoanSeekerEmploymentAndIncome from './pages/profilePage/LoanSeeker/LoanSeekerEmploymentAndIncome';
 import LoanSeekerResidentDetails from './pages/profilePage/LoanSeeker/LoanSeekerResidentDetails';
 import LoanSeekerLoanHistory from './pages/profilePage/LoanSeeker/LoanSeekerLoanHistory';
+// import LoanSeekerDashboard from './pages/dashboard/loanSeekerDashboard/LoanSeekerDashboard';
+import OverView from './pages/dashboard/loanSeekerDashboard/OverView';
+import CheckEligibility from './pages/dashboard/loanSeekerDashboard/CheckEligibility';
+import Messages from './pages/dashboard/loanSeekerDashboard/Messages';
+import UploadDocumentPage from './pages/dashboard/loanSeekerDashboard/UploadDocumentPage';
+import Notification from './pages/dashboard/loanSeekerDashboard/Notification';
+import LoanProviderDashboard from './pages/dashboard/loanProviderDashboard/LoanProviderDashboard';
+import Dashboard from './pages/dashboard/loanProviderDashboard/Dashboard';
+import EligibilityCheck from './pages/dashboard/loanProviderDashboard/EligibilityCheck';
+import LoanCreate from './pages/dashboard/loanProviderDashboard/LoanCreate';
+import Loans from './pages/dashboard/loanProviderDashboard/Loans';
 const LoanSearchPage = lazy(
   () => import('./pages/profilePage/LoanSeeker/LoanSearchPage')
 );
@@ -29,6 +40,9 @@ const LoanProviderProfileEdit = lazy(
 );
 const LoanProviderProfile = lazy(
   () => import('./pages/profilePage/LoanProvider/LoanProviderProfile')
+);
+const LoanSeekerDashboard = lazy(
+  () => import('./pages/dashboard/loanSeekerDashboard/LoanSeekerDashboard')
 );
 // import LoanProviderProfile from './pages/profilePage/LoanProvider/LoanProviderProfile';
 // import LoanProviderProfileEdit from './pages/profilePage/LoanProvider/LoanProviderProfileEdit';
@@ -99,6 +113,60 @@ const router = createBrowserRouter([
   {
     path: '/loanSearch',
     element: <LoanSearchPage />,
+  },
+  {
+    path: '/loanSeekerDashBoard',
+    element: <LoanSeekerDashboard />,
+    children: [
+      {
+        index: true,
+        element: <Navigate to={'/loanSeekerDashBoard/overView'} replace />,
+      },
+      { path: '/loanSeekerDashBoard/overView', element: <OverView /> },
+      {
+        path: '/loanSeekerDashBoard/checkEligibility',
+        element: <CheckEligibility />,
+      },
+      { path: '/loanSeekerDashBoard/messages', element: <Messages /> },
+      {
+        path: '/loanSeekerDashBoard/uploadDocuments',
+        element: <UploadDocumentPage />,
+      },
+      {
+        path: '/loanSeekerDashBoard/notification',
+        element: <Notification />,
+      },
+    ],
+  },
+  {
+    path: '/loanProviderDashboard',
+    element: <LoanProviderDashboard />,
+    children: [
+      {
+        index: true,
+        element: <Navigate to={'/loanProviderDashboard/dashboard'} />,
+      },
+      {
+        path: '/loanProviderDashboard/dashboard',
+        element: <Dashboard />,
+      },
+      {
+        path: '/loanProviderDashboard/checkEligibility',
+        element: <EligibilityCheck />,
+      },
+      {
+        path: '/loanProviderDashboard/createLoan',
+        element: <LoanCreate />,
+      },
+      {
+        path: '/loanProviderDashboard/loans',
+        element: <Loans />,
+      },
+      {
+        path: '/loanProviderDashboard/notification',
+        element: <LoanProviderNotification />,
+      },
+    ],
   },
 ]);
 

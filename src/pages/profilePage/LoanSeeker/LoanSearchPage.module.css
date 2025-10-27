@@ -66,3 +66,11 @@
   color: rgb(78, 76, 76);
   font-weight: 300;
 }
+
+.loanPostContainer {
+  margin-top: 20px;
+  display: flex;
+  column-gap: 60px;
+  flex-wrap: wrap;
+  row-gap: 20px;
+}

@@ -1,0 +1,46 @@
+.loanStatusContainer {
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  width: max-content;
+}
+
+.loanStatusContainer img {
+  width: 18px;
+  height: 18px;
+  padding: 4px;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.loanStatusContainer p {
+  font-size: 14px;
+  margin-left: 4px;
+}
+
+.btnBgFor-1 {
+  border: 1px solid var(--primaryColor);
+  background-color: var(--secondSectionBg);
+}
+
+.btnCheckIcon-1 {
+  border: 1px solid var(--primaryColor);
+}
+
+.btnText-1 {
+  color: var(--primaryColor);
+}
+
+.btnBgFor-2 {
+  border: 1px solid var(--statusColorBlue);
+  background-color: #0270ff58;
+}
+
+.btnCheckIcon-2 {
+  border: 1px solid var(--statusColorBlue);
+}
+
+.btnText-2 {
+  color: var(--statusColorBlue);
+}

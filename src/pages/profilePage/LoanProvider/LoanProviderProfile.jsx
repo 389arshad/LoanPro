@@ -8,13 +8,13 @@ function LoanProviderProfile() {
       <LoanProHeadingAndIcon />
       <div className={Styles.profileContainer}>
         <div className={Styles.profileImageAndNameContainer}>
-          <img src='./images/user-1.jpg' alt='' className={Styles.profileImg} />
+          <img src='/images/user-1.jpg' alt='' className={Styles.profileImg} />
           <h3>Chris</h3>
           <p className={Styles.paragraph}>A+ Rated Loan Provider</p>
           <span className={Styles.horizontalBar}></span>
           <div className={Styles.ratingAndStatusContainer}>
             <div>
-              <img src='./icons/star.png' alt='' />
+              <img src='/icons/star.png' alt='' />
               <p>4.7</p>
             </div>
             <div>

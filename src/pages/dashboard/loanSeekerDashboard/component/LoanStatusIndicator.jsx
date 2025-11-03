@@ -5,7 +5,7 @@ function LoanStatusIndicator({ status, btnNo = 1 }) {
       className={`${styles.loanStatusContainer} ${styles[`btnBgFor-${btnNo}`]}`}
     >
       <img
-        src='../../../../../public/icons/check.png'
+        src='/icons/check.png'
         alt='check sign'
         className={styles[`btnCheckIcon-${btnNo}`]}
       />

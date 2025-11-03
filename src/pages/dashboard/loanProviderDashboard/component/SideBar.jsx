@@ -14,7 +14,7 @@ function SideBar() {
         }}
       >
         <div className={styles.overViewNavCont}>
-          <img src='./icons/overview.png' alt='' className={styles.navIcons} />
+          <img src='/icons/overview.png' alt='' className={styles.navIcons} />
           <span>Dashboard</span>
         </div>
       </NavLink>
@@ -30,7 +30,7 @@ function SideBar() {
                   : `${styles['linkStyle']}`;
               }}
             >
-              <img src='./icons/check.png' className={styles.navIcons} />
+              <img src='/icons/check.png' className={styles.navIcons} />
               Check Eligibility
             </NavLink>
           </li>
@@ -43,7 +43,7 @@ function SideBar() {
                   : `${styles['linkStyle']}`;
               }}
             >
-              <img src='./icons/messenger.png' className={styles.navIcons} />
+              <img src='/icons/messenger.png' className={styles.navIcons} />
               Create a Loan
             </NavLink>
           </li>
@@ -61,7 +61,7 @@ function SideBar() {
                   : `${styles['linkStyle']}`;
               }}
             >
-              <img src='./icons/check.png' className={styles.navIcons} />
+              <img src='/icons/check.png' className={styles.navIcons} />
               Loan
             </NavLink>
           </li>
@@ -74,7 +74,7 @@ function SideBar() {
                   : `${styles['linkStyle']}`;
               }}
             >
-              <img src='./icons/messenger.png' className={styles.navIcons} />
+              <img src='/icons/messenger.png' className={styles.navIcons} />
               Notification
             </NavLink>
           </li>

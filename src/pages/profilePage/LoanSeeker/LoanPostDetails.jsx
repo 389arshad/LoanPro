@@ -81,7 +81,7 @@ function LoanPostDetails() {
         </div>
       </div>
       <div className={styles.postImgContainer}>
-        <img src='../../../../public/images/laptopUsing.png' alt='' />
+        <img src='/images/laptopUsing.png' alt='' />
       </div>
     </div>
   );

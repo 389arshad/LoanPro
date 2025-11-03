@@ -5,9 +5,9 @@ function LoanSeekerBasicEdit() {
     <div>
       <EditFormHeading>Edit Your Profile</EditFormHeading>
       <div className={styles.profileImageResetConatainer}>
-        <img src='./images/user-2.jpg' alt='' />
+        <img src='/images/user-2.jpg' alt='' />
         <button className={styles.plusBtn}>
-          <img src='./icons/plus.png' alt='' />
+          <img src='/icons/plus.png' alt='' />
           Upload new picture
         </button>
         <button>remove</button>

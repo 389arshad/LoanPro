@@ -13,7 +13,7 @@ function LoanSeekerProfile() {
           <h1>Get matched with the right lender for your financial goals</h1>
         </div>
         <img
-          src='./images/user-3.jpg'
+          src='/images/user-3.jpg'
           alt='person image'
           className={styles.userImage}
         />
@@ -22,14 +22,14 @@ function LoanSeekerProfile() {
         <div>
           <h4 className={styles.seekerName}>Ramesh Verma</h4>
           <div className={styles.locationContainer}>
-            <img src='./icons/pin.png' alt='' className={styles.locIcon} />
+            <img src='/icons/pin.png' alt='' className={styles.locIcon} />
             <p>Mumbai, Maharashtra</p>
           </div>
           <p className={styles.intent}>Looking for personal loan solution</p>
           <div className={styles.btnAndIconContainer}>
             <div className={styles.btn}>Request a loan</div>
             <img
-              src='./icons/pen.png'
+              src='/icons/pen.png'
               alt=''
               className={styles.penIcon}
               onClick={() => navigate('./edit', { replace: true })}

@@ -14,7 +14,7 @@ function LoanStatus({
           <p>{status}</p>
         </div>
         <img
-          src={`../../../../../public/icons/loanStatus-${loanStatusNo}.png`}
+          src={`/icons/loanStatus-${loanStatusNo}.png`}
           alt=''
           className={styles[`statusImgBgColor-${loanStatusNo}`]}
         />

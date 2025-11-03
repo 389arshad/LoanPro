@@ -7,17 +7,17 @@ function Loans() {
       <div className={styles.loanHeading}>
         <h2>Loans</h2>
         <div>
-          <img src='../../../../public/icons/sync.png' alt='' />
+          <img src='/icons/sync.png' alt='' />
           <h3>Refresh Pipline</h3>
         </div>
       </div>
       <div className={styles.btnAndSearchFieldContainer}>
         <div className={styles.searchField}>
-          <img src='../../../../public/icons/search.png' alt='' />
+          <img src='/icons/search.png' alt='' />
           <input type='text' placeholder='Search' />
         </div>
         <div className={styles.menuIconContainer}>
-          <img src='../../../../public/icons/menu.png' alt='' />
+          <img src='/icons/menu.png' alt='' />
         </div>
         <div className={styles.statusComponentContainer}>
           <StatusShowComponent

@@ -5,7 +5,7 @@ function CheckEligibility() {
       <h1>Check Eligibility</h1>
       <div className={styles.pullUpContainer}>
         <h4>Loan Information</h4>
-        <img src='../../../../public/icons/upload.png' alt='' />
+        <img src='./icons/upload.png' alt='' />
       </div>
       <div className={styles.formContainer}>
         <div className={styles.formContainerStep}>

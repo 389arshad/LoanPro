@@ -12,7 +12,7 @@ function NotificationDetailsBar({ title, notType = 0 }) {
           8
         </span>
       </div>
-      <img src='../../../../public/icons/notification.png' alt='' />
+      <img src='./icons/notification.png' alt='' />
     </div>
   );
 }

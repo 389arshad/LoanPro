@@ -9,7 +9,7 @@ function NotificationTopHeader({ notifNo = 0 }) {
         </span>
       </div>
       <div className={styles.btn}>
-        <img src='../../../../public/icons/check.png' alt='' />
+        <img src='./icons/check.png' alt='' />
         <button>Mark all as read</button>
       </div>
     </div>

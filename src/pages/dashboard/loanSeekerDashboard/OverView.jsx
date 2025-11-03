@@ -15,7 +15,7 @@ function OverView() {
           </p>
         </div>
         <div className={styles.btnForViewProvider}>
-          <img src='../../../../public/icons/eye.png' alt='' />
+          <img src='./icons/eye.png' alt='' />
           <p>view provider</p>
         </div>
       </div>
@@ -25,7 +25,7 @@ function OverView() {
           your current loan before applying for a new one. Your next payment of
           $2,850 is due on July 1, 2025
         </p>
-        <img src='../../../../public/icons/warning.png' alt='alert icons' />
+        <img src='./icons/warning.png' alt='alert icons' />
       </div>
       <div className={styles.loanStatusContainer}>
         <LoanStatus
@@ -59,18 +59,18 @@ function OverView() {
         <div>
           <div className={styles.mainLoanStatusContainer}>
             <div className={styles.headingConatiner}>
-              <img src='../../../../public/icons/google-docs.png' alt='' />
+              <img src='./icons/google-docs.png' alt='' />
               <h3>your active loan</h3>
             </div>
             <div className={styles.loanStatusAndOtherLoanDetailsContainer}>
               <LoanStatusIndicator status={'Approved'} />
               <div className={styles.loanId}>LP-2025-222</div>
               <img
-                src='../../../../public/icons/eye.png'
+                src='./icons/eye.png'
                 alt=''
                 className={styles.moveIconToRight}
               />
-              <img src='../../../../public/icons/download.png' alt='' />
+              <img src='./icons/download.png' alt='' />
             </div>
             <div className={styles.loanDetailsContainer}>
               <div>
@@ -202,9 +202,9 @@ function OverView() {
         <div className={styles.notificationAndMessageContainer}>
           <div className={styles.notificationDetailsContainer}>
             <div className={styles.notificationDetailsHeading}>
-              <img src='../../../../public/icons/notification.png' alt='' />
+              <img src='./icons/notification.png' alt='' />
               <h4>Recent Notification</h4>
-              <img src='../../../../public/icons/right-arrow.png' alt='' />
+              <img src='./icons/right-arrow.png' alt='' />
             </div>
             <NotificationMessage
               message={'Loan Repayment'}
@@ -220,12 +220,12 @@ function OverView() {
           </div>
           <div className={styles.messageDetailsContainer}>
             <div className={styles.messageDetailsHeading}>
-              <img src='../../../../public/icons/notification.png' alt='' />
+              <img src='./icons/notification.png' alt='' />
               <h4>Recent Message</h4>
-              <img src='../../../../public/icons/right-arrow.png' alt='' />
+              <img src='./icons/right-arrow.png' alt='' />
             </div>
             <div className={styles.messageContainer}>
-              <img src='../../../../public/images/user-2.jpg' alt='' />
+              <img src='./images/user-2.jpg' alt='' />
               <div className={styles.message}>
                 <h5>Michael Jackson </h5>
                 <span>5 Minute ago</span>
@@ -237,7 +237,7 @@ function OverView() {
               </div>
             </div>
             <div className={styles.messageContainer}>
-              <img src='../../../../public/images/user-1.jpg' alt='' />
+              <img src='./images/user-1.jpg' alt='' />
               <div className={styles.message}>
                 <h5>Michael Jackson </h5>
                 <span>5 Minute ago</span>

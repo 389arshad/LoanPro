@@ -1,0 +1,5 @@
+.loanStatusContainer {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(140px, 1fr));
+  padding: 8px 0;
+}

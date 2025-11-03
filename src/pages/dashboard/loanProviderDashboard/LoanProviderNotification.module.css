@@ -1,0 +1,49 @@
+.providerNotification {
+  padding: 30px 50px;
+}
+
+.providerNotification p {
+  color: gray;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.notificationDetailsBar {
+  margin-top: 20px;
+  display: flex;
+  column-gap: 40px;
+}
+
+.detailsBar {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  /* border: 1px solid gray; */
+  width: max-content;
+  column-gap: 30px;
+  border-radius: 12px;
+  padding-bottom: 20px;
+  box-shadow: 0 6px 4px rgba(0, 0, 0, 0.464);
+}
+
+.detailsBar h3 {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 4px;
+}
+
+.detailsBar img {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+}
+
+.notificationCurrentPageIndicatorContainer {
+  margin-top: 16px;
+  padding: 6px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-items: center;
+  background-color: var(--lightGray);
+  border-radius: 20px;
+}

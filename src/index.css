@@ -9,10 +9,14 @@
   --secondrayColor: #4ea62f;
   --darkGreen: #003601;
   --secondSectionBg: #eeffed;
+  --secondSectionBgBorder: #8cf987;
   --btnWhite: #ffffff;
+  --lightGray: #f5f5f5;
   --btnGreen: #b0ffaf;
   --phoneWidth: 280px;
   --phoneHeight: 560px;
+  --paragraphColor: #35323c;
+  --statusColorBlue: #0271ff;
 }
 
 @font-face {
@@ -23,3 +27,16 @@
 body {
   font-family: 'roboto';
 }
+
+/* html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh; 
+  display: flex;
+  flex-direction: column;
+} */

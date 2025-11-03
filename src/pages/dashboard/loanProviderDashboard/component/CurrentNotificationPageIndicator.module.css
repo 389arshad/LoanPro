@@ -1,0 +1,21 @@
+.indicatorBarItem {
+  display: flex;
+  font-size: 14px;
+  padding: 4px 8px;
+  border-radius: 20px;
+  width: 100%;
+  justify-content: center;
+  text-decoration: none;
+  color: black;
+}
+
+.indicatorBarItem h4 {
+  font-weight: 400;
+  text-transform: capitalize;
+  margin-right: 4px;
+}
+
+.active {
+  background-color: white;
+  border: 1px solid var(--primaryColor);
+}

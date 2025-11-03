@@ -1,0 +1,92 @@
+.loanContainer {
+  padding: 40px 30px;
+}
+
+.loanHeading {
+  display: flex;
+}
+
+.loanHeading h2 {
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--darkGreen);
+  margin-right: auto;
+}
+
+.loanHeading img {
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+}
+
+.loanHeading h3 {
+  font-size: 16px;
+}
+
+.loanHeading div {
+  display: flex;
+  align-items: center;
+}
+
+.btnAndSearchFieldContainer {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.searchField {
+  position: relative;
+}
+
+.searchField img {
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 6px;
+}
+
+.searchField input {
+  padding: 6px;
+  padding-left: 24px;
+  border-radius: 6px;
+  border: 1px solid gray;
+}
+
+.menuIconContainer {
+  margin-left: 12px;
+  padding: 3px;
+  border: 1px solid gray;
+  border-radius: 4px;
+}
+
+.menuIconContainer img {
+  width: 18px;
+  height: 18px;
+}
+
+.statusComponentContainer {
+  display: flex;
+  margin-left: auto;
+}
+
+.loanDetailsContainerHeading {
+  margin-top: 16px;
+  padding: 10px 0;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(140px, 1fr));
+  background-color: var(--secondSectionBg);
+
+  /* background: repeating-linear-gradient(
+    to right,
+    transparent,
+    transparent calc(33.33% - 5px),
+    #000 calc(33.33% - 5px),
+    #000 calc(33.33%)
+  ); */
+}
+
+.loanDetailsContainerHeading div {
+  /* border-right: 1px solid #c3ebc1; */
+}

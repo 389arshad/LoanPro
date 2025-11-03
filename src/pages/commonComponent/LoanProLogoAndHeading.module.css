@@ -1,7 +1,7 @@
 .flexforHeading {
   display: flex;
   align-items: center;
-  margin-bottom: 10px;
+  /* margin-bottom: 10px; */
 }
 
 .flexforHeading h2 {

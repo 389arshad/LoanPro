@@ -1,0 +1,81 @@
+.notificationContainer {
+  display: flex;
+  border: 1px solid gray;
+  padding: 14px;
+  border-radius: 14px;
+  margin-top: 14px;
+}
+
+.notificationContainer img {
+  margin-top: 3px;
+  margin-right: 10px;
+  width: 24px;
+  height: 24px;
+}
+
+.notificationBody h2 {
+  color: #35323c;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.notificationBody p {
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.notificationBody button {
+  color: white;
+  background-color: var(--darkGreen);
+  padding: 4px 10px;
+  font-size: 14px;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+
+.acceptBtn {
+  padding: 4px 16px;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--primaryColor);
+  width: max-content;
+  border-radius: 20px;
+}
+
+.acceptBtn h4 {
+  color: var(--primaryColor);
+  font-weight: 500;
+}
+.acceptBtn img {
+  width: 12px;
+  height: 12px;
+  padding: 2px;
+  border: 1px solid var(--darkGreen);
+  border-radius: 50%;
+  margin-right: 4px;
+}
+
+.decline {
+  color: red !important;
+}
+
+.declineContainer {
+  border: 1px solid red !important;
+}
+
+.acceptAndDeclineBtnContainer {
+  display: flex;
+  column-gap: 16px;
+}
+
+.replyBtn img {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+.receivedTimeOfNoti {
+  margin-left: auto;
+  font-size: 14px;
+  color: gray;
+}

@@ -1,0 +1,31 @@
+.detailsBar {
+  display: flex;
+  align-items: center;
+  column-gap: 30px;
+  padding: 10px;
+  padding-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.534);
+  width: max-content;
+}
+
+.detailsBar h3 {
+  font-size: 14px;
+  font-weight: 400;
+  margin-bottom: 6px;
+  text-transform: capitalize;
+}
+
+.detailsBar img {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+}
+
+.req {
+  color: var(--primaryColor);
+}
+
+.pen {
+  color: red;
+}

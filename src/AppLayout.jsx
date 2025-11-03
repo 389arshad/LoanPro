@@ -26,6 +26,12 @@ import Dashboard from './pages/dashboard/loanProviderDashboard/Dashboard';
 import EligibilityCheck from './pages/dashboard/loanProviderDashboard/EligibilityCheck';
 import LoanCreate from './pages/dashboard/loanProviderDashboard/LoanCreate';
 import Loans from './pages/dashboard/loanProviderDashboard/Loans';
+import LoanProviderNotification from './pages/dashboard/loanProviderDashboard/LoanProviderNotification';
+import AllNotification from './pages/dashboard/loanProviderDashboard/loanProviderNotificationPages/AllNotification';
+import LoanRequestNotification from './pages/dashboard/loanProviderDashboard/loanProviderNotificationPages/LoanRequestNotification';
+import MessageNotification from './pages/dashboard/loanProviderDashboard/loanProviderNotificationPages/MessageNotification';
+import AggrementNotification from './pages/dashboard/loanProviderDashboard/loanProviderNotificationPages/AggrementNotification';
+import LoanPostDetails from './pages/profilePage/LoanSeeker/LoanPostDetails';
 const LoanSearchPage = lazy(
   () => import('./pages/profilePage/LoanSeeker/LoanSearchPage')
 );
@@ -115,6 +121,10 @@ const router = createBrowserRouter([
     element: <LoanSearchPage />,
   },
   {
+    path: '/loanSearch/loanPostDetails',
+    element: <LoanPostDetails />,
+  },
+  {
     path: '/loanSeekerDashBoard',
     element: <LoanSeekerDashboard />,
     children: [
@@ -144,7 +154,7 @@ const router = createBrowserRouter([
     children: [
       {
         index: true,
-        element: <Navigate to={'/loanProviderDashboard/dashboard'} />,
+        element: <Navigate to={'/loanProviderDashboard/dashboard'} replace />,
       },
       {
         path: '/loanProviderDashboard/dashboard',
@@ -165,6 +175,33 @@ const router = createBrowserRouter([
       {
         path: '/loanProviderDashboard/notification',
         element: <LoanProviderNotification />,
+        children: [
+          {
+            index: true,
+            element: (
+              <Navigate
+                to={'/loanProviderDashboard/notification/allNotification'}
+                replace
+              />
+            ),
+          },
+          {
+            path: '/loanProviderDashboard/notification/allNotification',
+            element: <AllNotification />,
+          },
+          {
+            path: '/loanProviderDashboard/notification/loanRequestNotification',
+            element: <LoanRequestNotification />,
+          },
+          {
+            path: '/loanProviderDashboard/notification/messageNotification',
+            element: <MessageNotification />,
+          },
+          {
+            path: '/loanProviderDashboard/notification/aggrementNotification',
+            element: <AggrementNotification />,
+          },
+        ],
       },
     ],
   },

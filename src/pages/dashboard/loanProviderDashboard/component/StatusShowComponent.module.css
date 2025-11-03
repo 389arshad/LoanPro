@@ -1,0 +1,22 @@
+.status {
+  display: flex;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-left: 8px;
+  border: 1px solid gray;
+  align-items: center;
+}
+
+.status h4 {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.status span {
+  margin-left: 4px;
+}
+
+.activeStatus {
+  background-color: var(--primaryColor);
+  color: white;
+}

@@ -1,0 +1,135 @@
+.topBar {
+  padding: 20px 40px;
+  background-color: var(--lightGray);
+  border-bottom: 1px solid #bbb5b5;
+}
+
+.contactDetailsContainer {
+  display: flex;
+  column-gap: 100px;
+  justify-content: center;
+  align-content: center;
+  max-width: 1000px;
+  margin: 120px auto;
+}
+
+.contactUsMessage {
+  width: 380px;
+  margin-right: auto;
+}
+
+.contactUsMessage h2 {
+  font-size: 52px;
+}
+
+.p1 {
+  color: gray;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.p2 {
+  color: gray;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.iconsContainer {
+  display: flex;
+  column-gap: 12px;
+  margin-top: 22px;
+  margin-bottom: 14px;
+}
+
+.contactUsImg {
+  width: 50%;
+}
+
+.iconsContainer img {
+  width: 18px;
+  height: 18px;
+}
+
+.contactUSMessageBottomContainer {
+  display: flex;
+  column-gap: 40px;
+}
+
+.headPhoneIconContainer {
+  display: flex;
+  align-items: center;
+  column-gap: 8px;
+  margin-bottom: 8px;
+}
+
+.headPhoneIconContainer h4 {
+  font-size: 20px;
+}
+
+.headPhoneIconContainer img {
+  width: 18px;
+  height: 18px;
+  padding: 3px;
+  border: 1px solid gray;
+  border-radius: 50%;
+}
+
+.contactUsMessageBottomDetails {
+  width: 50%;
+}
+
+.contactUsMessageBottomDetails h5 {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+
+.contactUsMessageBottomDetails p {
+  color: gray;
+}
+
+.contactUsForm {
+  padding: 40px;
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.241);
+  border-radius: 10px;
+}
+
+.inputAndLabelContainer {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+  margin-bottom: 14px;
+}
+
+.inputAndLabelContainer label {
+  color: gray;
+}
+
+.inputAndLabelContainer input {
+  font-size: 16px;
+  padding: 6px 8px;
+  width: 320px;
+  border-radius: 4px;
+  border: 1px solid gray;
+  color: black;
+}
+
+.inputAndLabelContainer textarea {
+  border-radius: 4px;
+  padding: 8px 6px;
+}
+
+.inputAndLabelContainer textarea:focus {
+  outline: 2px solid var(--primaryColor);
+}
+
+.btn {
+  margin-top: 8px;
+  border-radius: 20px;
+  width: 100%;
+  padding: 6px;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  background-color: var(--darkGreen);
+}

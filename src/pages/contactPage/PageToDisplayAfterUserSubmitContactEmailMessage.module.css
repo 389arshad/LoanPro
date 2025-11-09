@@ -1,0 +1,36 @@
+.mainBody {
+  width: 100vw;
+  height: 100vh;
+}
+
+.topBar {
+  padding: 20px 40px;
+  background-color: var(--lightGray);
+  border-bottom: 1px solid #bbb5b5;
+}
+
+.messsageAndBtnContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.messsageAndBtnContainer p {
+  font-size: 26px;
+  font-weight: 500;
+  color: var(--primaryColor);
+}
+
+.messsageAndBtnContainer button {
+  padding: 8px 14px;
+  background-color: var(--darkGreen);
+  color: white;
+  font-weight: 600;
+  border-radius: 20px;
+  margin-top: 16px;
+}

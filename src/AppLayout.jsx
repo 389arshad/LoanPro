@@ -32,6 +32,11 @@ import LoanRequestNotification from './pages/dashboard/loanProviderDashboard/loa
 import MessageNotification from './pages/dashboard/loanProviderDashboard/loanProviderNotificationPages/MessageNotification';
 import AggrementNotification from './pages/dashboard/loanProviderDashboard/loanProviderNotificationPages/AggrementNotification';
 import LoanPostDetails from './pages/profilePage/LoanSeeker/LoanPostDetails';
+import PageNotFountError from './pages/errorsPages/PageNotFountError';
+import ContactPage from './pages/contactPage/ContactPage';
+import PageToDisplayAfterUserSubmitContactEmailMessage from './pages/contactPage/PageToDisplayAfterUserSubmitContactEmailMessage';
+import PageToDisplayAfterSuccessfulDocSubmitting from './pages/dashboard/loanSeekerDashboard/PageToDisplayAfterSuccessfulDocSubmitting';
+import SuccessfulPaymentPage from './pages/SuccessfulPaymentPage/SuccessfulPaymentPage';
 const LoanSearchPage = lazy(
   () => import('./pages/profilePage/LoanSeeker/LoanSearchPage')
 );
@@ -149,6 +154,14 @@ const router = createBrowserRouter([
     ],
   },
   {
+    path: '/afterSuccessfullFormSubmition',
+    element: <PageToDisplayAfterSuccessfulDocSubmitting />,
+  },
+  {
+    path: '/successfulPayment',
+    element: <SuccessfulPaymentPage />,
+  },
+  {
     path: '/loanProviderDashboard',
     element: <LoanProviderDashboard />,
     children: [
@@ -204,6 +217,18 @@ const router = createBrowserRouter([
         ],
       },
     ],
+  },
+  {
+    path: '/pageNotFound',
+    element: <PageNotFountError />,
+  },
+  {
+    path: '/contactUs',
+    element: <ContactPage />,
+  },
+  {
+    path: '/message',
+    element: <PageToDisplayAfterUserSubmitContactEmailMessage />,
   },
 ]);
 

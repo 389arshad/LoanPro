@@ -1,0 +1,12 @@
+.btn {
+  padding: 8px 14px;
+  background-color: var(--darkGreen);
+  color: white;
+  font-weight: 600;
+  border-radius: 20px;
+  margin-top: 16px;
+}
+
+.linkStyle {
+  align-self: center;
+}

@@ -1,0 +1,32 @@
+.mainBody {
+  background-color: #f8f8f8;
+  display: block;
+  height: 100vh;
+  position: relative;
+}
+.messageAndBtnContainer {
+  width: 70%;
+  height: 75%;
+  background-color: white;
+  border: 1px solid #b9b3b3;
+  border-radius: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.centerContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.centerContainer p {
+  font-size: 20px;
+  font-weight: 500;
+}

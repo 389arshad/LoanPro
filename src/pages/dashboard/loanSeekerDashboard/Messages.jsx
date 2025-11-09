@@ -8,7 +8,7 @@ function Messages() {
       <p>See Your all recent massages</p>
       <div className={styles.messageBox}>
         <div className={styles.messageHeader}>
-          <img src='./images/user-2.jpg' alt='' />
+          <img src='/images/user-2.jpg' alt='' />
           <h4>John</h4>
         </div>
         <MessageContainer_1 />

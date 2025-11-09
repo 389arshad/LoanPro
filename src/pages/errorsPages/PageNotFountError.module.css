@@ -1,0 +1,45 @@
+.topBar {
+  padding: 15px 30px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+}
+
+.imgAndTextContainer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.imgContainer {
+  width: max-content;
+  margin: 0 auto;
+  position: relative;
+}
+
+.imgContainer img {
+  width: 550px;
+}
+
+.textContainer {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  left: 50%;
+  transform: translate(-50%, 20%);
+  bottom: 0px;
+}
+
+.textContainer h3 {
+  text-transform: capitalize;
+  font-size: 32px;
+  color: black;
+  text-align: center;
+}
+
+.textContainer p {
+  font-size: 14px;
+  color: var(--paragraphColor);
+  margin-top: 14px;
+  text-align: center;
+}

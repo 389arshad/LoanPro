@@ -23,6 +23,11 @@
 .navItemContainer li {
   list-style: none;
   margin-right: 40px;
+  color: black;
+}
+
+.link {
+  text-decoration: none;
 }
 
 .LogRegBtnContainer {

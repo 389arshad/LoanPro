@@ -1,3 +1,4 @@
+import { NavLink } from 'react-router-dom';
 import styles from './navBar.module.css';
 
 function NavBar({ setIsLoginVisible, setShowRegsitrationOption }) {
@@ -12,7 +13,9 @@ function NavBar({ setIsLoginVisible, setShowRegsitrationOption }) {
           <ul className={styles.navItemContainer}>
             <li>Home</li>
             <li>About us</li>
-            <li>Contact us</li>
+            <NavLink to={'/contactUs'} className={styles.link}>
+              <li>Contact us</li>
+            </NavLink>
             <li>How it works</li>
           </ul>
         </nav>

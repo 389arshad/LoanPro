@@ -2,7 +2,7 @@
   background-color: var(--secondrayColor);
   padding: 100px 100px;
   display: flex;
-  border-radius: 60px;
+  border-radius: 80px;
 }
 
 .textAndButtonsContainer {
@@ -34,9 +34,13 @@
 
 .btnContainer {
   margin-top: 14px;
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
 }
 
 .photosGrid {
+  margin-left: auto;
   display: grid;
   gap: 16px;
   grid-template-columns: 1fr 1fr;
@@ -74,4 +78,253 @@
   height: 100%;
   border-radius: 20px;
   overflow: hidden;
+}
+
+@media screen and (max-width: 1330px) {
+  .textAndButtonsContainer {
+    width: max-content;
+  }
+
+  .mainContainer {
+    padding: 80px 80px;
+  }
+
+  .firstText {
+    font-size: 18px;
+  }
+  .heading {
+    font-size: 70px;
+  }
+
+  .lastText {
+    font-size: 20px;
+  }
+
+  .photosGrid {
+    gap: 16px;
+    grid-template-columns: 260px 260px;
+    grid-template-rows: repeat(6, 80px);
+  }
+}
+
+@media screen and (max-width: 1220px) {
+  .mainContainer {
+    padding: 70px;
+  }
+
+  .photosGrid {
+    grid-template-columns: 220px;
+    grid-template-rows: repeat(6, 60px);
+  }
+}
+
+@media screen and (max-width: 1120px) {
+  .heading {
+    font-size: 60px;
+  }
+
+  .lastText {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 1030px) {
+  .photosGrid {
+    grid-template-columns: 200px 200px;
+    grid-template-rows: repeat(6, 55px);
+  }
+}
+
+@media screen and (max-width: 880px) {
+  .heading {
+    font-size: 50px;
+  }
+
+  .lastText {
+    font-size: 16px;
+  }
+
+  .photosGrid {
+    grid-template-columns: 190px 190px;
+    grid-template-rows: repeat(6, 50px);
+  }
+}
+
+@media screen and (max-width: 850px) {
+  .mainContainer {
+    padding: 55px 55px;
+    /* background-color: var(--backGroundColorForMobile); */
+    border: none;
+  }
+
+  .heading {
+    font-size: 44px;
+  }
+
+  .lastText {
+    font-size: 14px;
+  }
+
+  .photosGrid {
+    grid-template-columns: 170px 170px;
+    grid-template-rows: repeat(6, 50px);
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .mainContainer {
+    flex-direction: column;
+    border-radius: 0;
+    align-items: center;
+    padding: 30px;
+    background-color: var(--backGroundColorForMobile);
+  }
+
+  .firstText {
+    font-size: 16px;
+    padding: 3px 12px;
+    border: 1px solid var(--primaryColor);
+    color: black;
+  }
+
+  .textAndButtonsContainer {
+    width: 75%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .heading {
+    text-align: center;
+    color: black;
+  }
+
+  .lastText {
+    text-align: center;
+    color: #8c8c8c;
+    font-size: 24px;
+  }
+
+  .btnContainer {
+    margin-bottom: 28px;
+  }
+
+  .photosGrid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(6, 70px);
+    margin-left: 0;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  /* .mainContainer {
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    background-color: var(--backGroundColorForMobile);
+  } */
+
+  .firstText {
+    font-size: 12px;
+    padding: 3px 12px;
+    border: 1px solid var(--primaryColor);
+    color: black;
+  }
+
+  .textAndButtonsContainer {
+    width: 75%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .heading {
+    font-size: 36px;
+  }
+
+  .lastText {
+    font-size: 20px;
+  }
+
+  .btnContainer {
+    margin-bottom: 28px;
+  }
+
+  .photosGrid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(6, 60px);
+    margin-left: 0;
+  }
+}
+
+@media screen and (max-width: 490px) {
+  .textAndButtonsContainer {
+    width: 85%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .heading {
+    font-size: 30px;
+  }
+
+  .lastText {
+    font-size: 20px;
+  }
+
+  .btnContainer {
+    margin-bottom: 18px;
+  }
+
+  .photosGrid {
+    grid-template-rows: repeat(6, 50px);
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .mainContainer {
+    padding: 25px;
+  }
+
+  .btnContainer {
+    margin-top: 8px;
+  }
+
+  .firstText {
+    font-size: 8px;
+  }
+
+  .heading {
+    font-size: 24px;
+  }
+
+  .lastText {
+    font-size: 16px;
+  }
+
+  .textAndButtonsContainer {
+    width: 90%;
+    row-gap: 6px;
+  }
+
+  .photosGrid {
+    grid-template-rows: repeat(6, 42px);
+  }
+}
+
+@media screen and (max-width: 390px) {
+  .photosGrid {
+    grid-template-rows: repeat(6, 36px);
+    gap: 12px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .photosGrid {
+    grid-template-rows: repeat(6, 32px);
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .lastText {
+    font-size: 14px;
+  }
 }

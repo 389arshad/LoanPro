@@ -3,9 +3,10 @@
   max-width: 1220px;
   /* height: 55px; */
   display: flex;
+  align-items: center;
 }
 
-.nav nav {
+.navContainer {
   display: flex;
   align-items: center;
 }
@@ -20,9 +21,21 @@
   align-items: center;
 }
 
+.navItemsAndBtnContainer {
+  display: flex;
+  flex: 1;
+  align-items: center;
+}
+
+.navIcon {
+  width: 24px;
+  height: 24px;
+  display: none;
+}
+
 .navItemContainer li {
   list-style: none;
-  margin-right: 40px;
+  margin-left: 40px;
   color: black;
 }
 
@@ -71,3 +84,240 @@
   font-size: 20px;
   font-weight: 600;
 }
+
+.closeIcon {
+  width: 24px;
+  height: 24px;
+  display: none;
+}
+
+@media screen and (max-width: 1220px) {
+  .nav {
+    max-width: 1000px;
+  }
+
+  .navParentDiv {
+    padding: 20px 0;
+  }
+
+  .login {
+    padding: 8px 12px;
+    padding-right: 8px;
+  }
+
+  .registerbtn {
+    padding: 8px 14px;
+  }
+
+  .arrowStyle {
+    padding: 4px;
+    border-radius: 50%;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .nav {
+    max-width: 880px;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  .nav {
+    max-width: 730px;
+  }
+
+  .iconAndCompNameContainer {
+    margin-right: 20px;
+  }
+
+  .navItemContainer li {
+    font-size: 14px;
+    margin-left: 25px;
+  }
+
+  .login {
+    padding: 6px 8px;
+    padding-right: 5px;
+    font-size: 14px;
+  }
+
+  .registerbtn {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .arrowStyle {
+    padding: 2px;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .nav {
+    max-width: 680px;
+  }
+
+  .navItemsAndBtnContainer {
+    /* display: none; */
+  }
+
+  .displayOrHide {
+    display: flex;
+  }
+
+  .iconAndCompNameContainer {
+    display: flex;
+  }
+}
+
+@media screen and (max-width: 670px) {
+  .navParentDiv {
+    padding: 18px 30px;
+    position: relative;
+  }
+
+  .nav {
+    max-width: 100%;
+  }
+
+  .hideIconAndCompNameContainerAndCloseIcon {
+    display: none;
+  }
+
+  .displayOrHide {
+    display: none;
+  }
+
+  .navContainer {
+    margin-left: 0;
+  }
+
+  .navIcon {
+    display: block;
+    margin-left: auto;
+  }
+
+  .hideHamburgerIcon {
+    display: none;
+  }
+
+  .closeIcon {
+    display: block;
+    margin-left: auto;
+  }
+
+  .navItemContainer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navItemContainer li {
+    margin-left: 0;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    border-bottom: 1px solid black;
+  }
+
+  .displayNavItems {
+    display: flex;
+  }
+
+  .hideNavItems {
+    display: none;
+  }
+
+  /* .navItemContainer {
+    display: none;
+  } */
+
+  .navItemsAndBtnContainer {
+    padding: 20px;
+    flex-direction: column;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    width: calc(100% - 40px);
+    background-color: #f7fff0;
+    border-radius: 10px;
+    border: 1px solid black;
+    z-index: 999;
+  }
+
+  .LogRegBtnContainer {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 0;
+    /* display: none; */
+  }
+
+  .login {
+    /* display: none; */
+    display: flex;
+    align-items: center;
+    width: 250px;
+    padding: 6px 14px;
+    padding-right: 6px;
+    font-size: 16px;
+    margin-top: 8px;
+  }
+
+  .arrowStyle {
+    margin-left: auto;
+    padding: 4px;
+  }
+
+  .registerbtn {
+    /* display: none; */
+    width: 250px;
+    font-size: 16px;
+    padding: 10px;
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+
+@media screen and (max-width: 440px) {
+  .navParentDiv {
+    padding: 14px 20px;
+  }
+  .closeIcon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .img {
+    height: 26px;
+  }
+
+  .companyName {
+    font-size: 18px;
+  }
+
+  .navItemContainer li {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .navIcon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* @media screen and (max-width: 360px) {
+  .closeIcon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .img {
+    height: 26px;
+  }
+
+  .companyName {
+    font-size: 18px;
+  }
+} */

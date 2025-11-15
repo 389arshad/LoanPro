@@ -2,6 +2,7 @@
   padding: 80px 100px;
   background-color: var(--secondSectionBg);
   display: flex;
+  column-gap: 20px;
   align-items: center;
 }
 
@@ -41,8 +42,8 @@
 }
 
 .insideImage {
-  width: 390px;
-  height: 510px;
+  width: 85%;
+  height: 85%;
   border: 2px solid white;
   border-radius: 20px;
   position: relative;
@@ -81,4 +82,275 @@
   font-size: 16px;
   margin-left: 6px;
   background-color: #f7f7f715;
+}
+
+@media screen and (max-width: 1220px) {
+  .textContainer {
+    width: 520px;
+  }
+
+  .textContainer p {
+    font-size: 20px;
+    margin-top: 16px;
+    margin-bottom: 32px;
+  }
+
+  .heading {
+    font-size: 62px;
+  }
+
+  .imageContainer {
+    width: 450px;
+    height: 570px;
+  }
+
+  /* .insideImage {
+    width: 390px;
+    height: 510px;
+  } */
+}
+
+@media screen and (max-width: 1120px) {
+  .fifthSectionContainer {
+    padding: 60px 80px;
+  }
+
+  .textContainer {
+    width: 450px;
+  }
+
+  .textContainer p {
+    font-size: 20px;
+    margin-top: 16px;
+    margin-bottom: 32px;
+  }
+
+  .heading {
+    font-size: 52px;
+  }
+
+  .imageContainer {
+    width: 400px;
+    height: 520px;
+  }
+}
+
+@media screen and (max-width: 930px) {
+  .fifthSectionContainer {
+    padding: 60px 60px;
+  }
+
+  .textContainer {
+    width: 400px;
+  }
+
+  .textContainer p {
+    font-size: 20px;
+    margin-top: 16px;
+    margin-bottom: 32px;
+  }
+
+  .heading {
+    font-size: 48px;
+  }
+
+  .imageContainer {
+    width: 350px;
+    height: 450px;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  .fifthSectionContainer {
+    padding: 40px;
+  }
+
+  .textContainer {
+    width: 340px;
+  }
+
+  .textContainer p {
+    font-size: 20px;
+    margin-top: 16px;
+    margin-bottom: 32px;
+  }
+
+  .heading {
+    font-size: 40px;
+  }
+
+  .imageContainer {
+    width: 300px;
+    height: 400px;
+  }
+}
+
+@media screen and (max-width: 710px) {
+  .fifthSectionContainer {
+    padding: 40px;
+  }
+
+  .textContainer {
+    width: 300px;
+  }
+
+  .textContainer p {
+    font-size: 18px;
+  }
+
+  .heading {
+    font-size: 36px;
+  }
+
+  .imageContainer {
+    width: 260px;
+    height: 360px;
+  }
+
+  .blurSection span {
+    font-size: 16px;
+  }
+
+  .blurSection div {
+    font-size: 22px;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .fifthSectionContainer {
+    padding: 40px;
+  }
+
+  .textContainer {
+    width: 250px;
+  }
+
+  .textContainer p {
+    font-size: 16px;
+  }
+
+  .heading {
+    font-size: 30px;
+  }
+
+  .imageContainer {
+    width: 220px;
+    height: 300px;
+  }
+
+  .blurSection span {
+    font-size: 16px;
+  }
+
+  .blurSection div {
+    font-size: 22px;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  .fifthSectionContainer {
+    flex-direction: column;
+    padding: 40px;
+  }
+
+  .textContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    margin-bottom: 30px;
+  }
+
+  .textContainer p {
+    margin-top: 16px;
+    margin-bottom: 16px;
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .heading {
+    font-size: 36px;
+    text-align: center;
+  }
+
+  .imageContainer {
+    width: 310px;
+    height: 400px;
+  }
+
+  .blurSection span {
+    font-size: 18px;
+  }
+
+  .blurSection div {
+    font-size: 24px;
+  }
+
+  .imageContainer {
+    margin-left: 0;
+  }
+}
+
+@media screen and (max-width: 465px) {
+  .fifthSectionContainer {
+    padding: 30px;
+  }
+
+  .textContainer {
+    width: 85%;
+    margin-bottom: 30px;
+  }
+
+  .textContainer p {
+    margin-top: 14px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .heading {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .imageContainer {
+    width: 310px;
+    height: 400px;
+  }
+
+  .blurSection span {
+    font-size: 18px;
+  }
+
+  .blurSection div {
+    font-size: 24px;
+  }
+
+  .imageContainer {
+    margin-left: 0;
+  }
+}
+
+@media screen and (max-width: 465px) {
+  .heading {
+    font-size: 26px;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .imageContainer {
+    width: 280px;
+    height: 360px;
+  }
+
+  .blurSection span {
+    font-size: 18px;
+  }
+
+  .blurSection div {
+    font-size: 24px;
+  }
+
+  .imageContainer {
+    margin-left: 0;
+  }
 }

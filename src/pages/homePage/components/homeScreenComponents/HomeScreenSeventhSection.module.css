@@ -30,3 +30,104 @@
 .question {
   flex: 0 0 100%;
 }
+
+@media screen and (max-width: 1020px) {
+  .questionsContainer {
+    width: 900px;
+  }
+
+  .questionsContainer p {
+    width: 690px;
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+
+  .questionsContainer h1 {
+    font-size: 46px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+  }
+}
+
+@media screen and (max-width: 950px) {
+  .questionsContainer {
+    width: 840px;
+  }
+
+  .questionsContainer p {
+    width: 660px;
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .questionsContainer h1 {
+    font-size: 36px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+  }
+}
+
+@media screen and (max-width: 950px) {
+  .questionsContainer {
+    width: 90%;
+  }
+
+  .questionsContainer p {
+    width: 100%;
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .questionsContainer h1 {
+    font-size: 36px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+  }
+}
+
+@media screen and (max-width: 880px) {
+  .seventySection {
+    padding: 40px 0;
+  }
+
+  .questionsContainer p {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 630px) {
+  .questionsContainer p {
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+
+  .questionsContainer h1 {
+    font-size: 30px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+  }
+}
+
+@media screen and (max-width: 520px) {
+  .questionsContainer p {
+    font-size: 12px;
+    margin-bottom: 24px;
+  }
+
+  .questionsContainer h1 {
+    font-size: 25px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .questionsContainer p {
+    font-size: 9px;
+    margin-bottom: 24px;
+  }
+
+  .questionsContainer h1 {
+    font-size: 21px;
+  }
+}

@@ -29,3 +29,145 @@
   display: flex;
   gap: 30px;
 }
+
+@media screen and (max-width: 1360px) {
+  .textContainer {
+    flex: 0 0 400px;
+  }
+
+  .textContainer h1 {
+    font-size: 62px;
+  }
+
+  .textContainer p {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 1260px) {
+  .sixthSectionContainer {
+    padding: 64px 80px;
+  }
+
+  .textContainer {
+    flex: 0 0 350px;
+  }
+
+  .textContainer h1 {
+    font-size: 52px;
+  }
+
+  .textContainer p {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 1120px) {
+  .sixthSectionContainer {
+    padding: 60px 60px;
+  }
+
+  .textContainer {
+    flex: 0 0 300px;
+  }
+
+  .textContainer h1 {
+    font-size: 42px;
+  }
+
+  .textContainer p {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 730px) {
+  .sixthSectionContainer {
+    padding: 0;
+    flex-direction: column;
+    border-radius: 0;
+    background-color: var(--backGroundColorForMobile);
+    gap: 6vw;
+  }
+
+  .textContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 80%;
+    height: fit-content;
+    flex: 0 0 0;
+    margin-top: 40px;
+  }
+
+  .textContainer h1 {
+    color: var(--darkGreen);
+    text-align: center;
+  }
+
+  .textContainer p {
+    color: black;
+    text-align: center;
+  }
+
+  .profileContainer {
+    width: 100%;
+    padding: 40px;
+    border-radius: 60px;
+    background-color: var(--secondrayColor);
+  }
+}
+
+@media screen and (max-width: 580px) {
+  .sixthSectionContainer {
+    padding: 0;
+    border-radius: 0;
+  }
+
+  .textContainer h1 {
+    font-size: 30px;
+  }
+
+  .textContainer p {
+    font-size: 20px;
+    color: black;
+    text-align: center;
+  }
+
+  .profileContainer {
+    padding: 30px;
+    border-radius: 30px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .textContainer h1 {
+    font-size: 26px;
+  }
+
+  .textContainer p {
+    font-size: 16px;
+    color: black;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 490px) {
+}
+
+@media screen and (max-width: 450px) {
+  .profileContainer {
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .textContainer h1 {
+    font-size: 22px;
+  }
+
+  .textContainer p {
+    font-size: 12px;
+    color: black;
+    text-align: center;
+  }
+}

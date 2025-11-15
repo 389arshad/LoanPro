@@ -68,3 +68,131 @@
   bottom: 0;
   left: 0;
 }
+
+@media screen and (max-width: 1330px) {
+  .heading {
+    font-size: 12px;
+    margin-top: 16px;
+    padding-bottom: 6px;
+  }
+
+  .userListItemContainer {
+    padding: 10px 0;
+  }
+}
+
+@media screen and (max-width: 1030px) {
+  .horizontalBar {
+    height: 28px;
+    width: 10px;
+    margin-right: 6px;
+  }
+
+  .centerTheContaint {
+    font-size: 16px;
+  }
+
+  .settingIcon {
+    width: 26px;
+    height: 26px;
+    padding: 6px;
+  }
+
+  .heading {
+    font-size: 8px;
+    margin-top: 10px;
+    padding-bottom: 6px;
+  }
+
+  .userListItemContainer {
+    padding: 10px 0;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  .horizontalBar {
+    height: 28px;
+    width: 10px;
+    margin-right: 6px;
+  }
+
+  .centerTheContaint {
+    font-size: 16px;
+  }
+
+  .settingIcon {
+    width: 26px;
+    height: 26px;
+    padding: 6px;
+  }
+
+  .heading {
+    font-size: 8px;
+    margin-top: 10px;
+    padding-bottom: 6px;
+  }
+
+  .userListItemContainer {
+    padding: 10px 0;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .loanPortalBody {
+    border: 1px solid #c1d3b2;
+  }
+
+  .horizontalBar {
+    height: 28px;
+    width: 12px;
+    margin-right: 6px;
+  }
+
+  .centerTheContaint {
+    font-size: 16px;
+  }
+
+  .settingIcon {
+    width: 26px;
+    height: 26px;
+    padding: 6px;
+  }
+
+  .heading {
+    font-size: 8px;
+    margin-top: 10px;
+    padding-bottom: 6px;
+  }
+
+  .userListItemContainer {
+    padding: 10px 0;
+  }
+}
+
+@media screen and (max-width: 410px) {
+  .horizontalBar {
+    height: 24px;
+    width: 8px;
+    margin-right: 4px;
+  }
+
+  .centerTheContaint {
+    font-size: 16px;
+  }
+
+  .settingIcon {
+    width: 18px;
+    height: 18px;
+    padding: 4px;
+  }
+
+  .heading {
+    font-size: 6px;
+    margin-top: 10px;
+    padding-bottom: 6px;
+  }
+
+  .userListItemContainer {
+    padding: 6px 0;
+  }
+}

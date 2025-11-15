@@ -3,9 +3,11 @@ function FooterNavItems({ heading, items }) {
   return (
     <div className={styles.navContainer}>
       <h3>{heading}</h3>
-      {items.map((item) => (
-        <span>{item}</span>
-      ))}
+      <div>
+        {items.map((item) => (
+          <span>{item}</span>
+        ))}
+      </div>
     </div>
   );
 }

@@ -15,9 +15,8 @@ h3 {
   font-weight: 500;
 }
 
-.questionContainer span {
-  font-size: 24px;
-  padding: 0 4px;
+.iconsContainer {
+  padding: 4px;
   border: 1px solid var(--darkGreen);
   border-radius: 100%;
   margin-left: auto;
@@ -27,4 +26,109 @@ h3 {
 .questionContainer div p {
   margin-top: 8px;
   text-align: left;
+}
+
+.iconsContainer img {
+  width: 14px;
+}
+
+@media screen and (max-width: 1020px) {
+  .questionContainer div p {
+    font-size: 16px;
+  }
+
+  .iconsContainer {
+    padding: 2px;
+    align-self: center;
+  }
+
+  .iconsContainer img {
+    width: 8px;
+    height: 8px;
+  }
+}
+
+@media screen and (max-width: 960px) {
+  .iconsContainer {
+    padding: 4px;
+  }
+
+  .iconsContainer {
+    padding: 2px;
+    align-self: center;
+  }
+
+  .iconsContainer img {
+    width: 8px;
+    height: 8px;
+  }
+}
+
+@media screen and (max-width: 910px) {
+  h3 {
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  .questionContainer div p {
+    font-size: 14px;
+  }
+
+  .iconsContainer {
+    padding: 2px;
+    align-self: center;
+  }
+
+  .iconsContainer img {
+    width: 8px;
+    height: 8px;
+  }
+}
+
+@media screen and (max-width: 850px) {
+  .questionContainer {
+    padding: 18px;
+  }
+
+  h3 {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 630px) {
+  .questionContainer {
+    padding: 15px;
+  }
+
+  h3 {
+    font-size: 14px;
+  }
+
+  .questionContainer div p {
+    font-size: 10px;
+  }
+
+  .iconsContainer {
+    padding: 0;
+    border: none;
+    border-radius: 0;
+  }
+
+  /* .iconsContainer img {
+  } */
+}
+
+@media screen and (max-width: 520px) {
+  .questionContainer {
+    padding: 12px;
+    margin-bottom: 16px;
+  }
+
+  h3 {
+    font-size: 12px;
+  }
+
+  .questionContainer div p {
+    font-size: 8px;
+  }
 }

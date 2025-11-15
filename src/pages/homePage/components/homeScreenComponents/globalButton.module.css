@@ -16,3 +16,34 @@
   border-radius: 50px;
   color: black;
 }
+
+@media screen and (max-width: 1220px) {
+  .globalButton {
+    padding: 8px 12px;
+    padding-right: 6px;
+  }
+
+  .arrow {
+    padding: 4px;
+    margin-left: 6px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .globalButton {
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 395px) {
+  .globalButton {
+    padding: 6px 10px;
+    padding-right: 4px;
+    font-size: 10px;
+  }
+
+  .arrow {
+    padding: 4px;
+    margin-left: 6px;
+  }
+}

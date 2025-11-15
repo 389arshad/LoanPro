@@ -13,7 +13,13 @@ function Questions({ answer = false, question }) {
         )}
       </div>
 
-      <span>{answer ? '-' : '+'}</span>
+      <span className={styles.iconsContainer}>
+        {answer ? (
+          <img src='/icons/plus.png' alt='plus icon' />
+        ) : (
+          <img src='/icons/minus.png' alt='plus icon' />
+        )}
+      </span>
     </div>
   );
 }

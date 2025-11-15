@@ -1,8 +1,15 @@
 import GlobalButton from './globalButton';
 import styles from './HeaderHero.module.css';
-function HeaderHero() {
+function HeaderHero({ makeHeroSectionBlurIFMenuOpen }) {
+  console.log(makeHeroSectionBlurIFMenuOpen);
   return (
-    <div className={styles.heroContainer}>
+    <div
+      className={
+        makeHeroSectionBlurIFMenuOpen
+          ? `${styles.heroContainer} ${styles.makeHeroSectionBlur}`
+          : `${styles.heroContainer}`
+      }
+    >
       <div className={styles.heroDetails}>
         <div className={styles.headerDetailsText}>Get your loan easily</div>
         <h1>Your trusted partner in easy, fast loans</h1>

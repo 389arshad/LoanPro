@@ -72,3 +72,172 @@
 .blackBar_2 {
   height: 70px;
 }
+
+@media screen and (max-width: 1310px) {
+  .price {
+    font-size: 26px;
+  }
+
+  .blueBar_1 {
+    height: 30px;
+  }
+
+  .blueBar_2 {
+    height: 40px;
+  }
+
+  .blueBar_3 {
+    height: 45px;
+  }
+
+  .blackBar_1 {
+    height: 50px;
+  }
+
+  .blackBar_2 {
+    height: 65px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    padding: 12px 18px;
+  }
+
+  .price {
+    font-size: 22px;
+  }
+
+  .image {
+    width: 22px;
+    height: 22px;
+    padding: 3px;
+    border-radius: 50px;
+  }
+
+  .blackBar {
+    width: 16px;
+    margin-right: 4px;
+  }
+
+  .blueBar {
+    width: 16px;
+    margin-right: 4px;
+  }
+
+  .blueBar_1 {
+    height: 22px;
+  }
+
+  .blueBar_2 {
+    height: 32px;
+  }
+
+  .blueBar_3 {
+    height: 36px;
+  }
+
+  .blackBar_1 {
+    height: 40px;
+  }
+
+  .blackBar_2 {
+    height: 54px;
+  }
+}
+
+@media screen and (max-width: 950px) {
+  .container {
+    padding: 8px 10px;
+  }
+
+  .price {
+    font-size: 20px;
+  }
+
+  .image {
+    width: 20px;
+    height: 20px;
+    padding: 3px;
+    border-radius: 50px;
+  }
+
+  .blackBar {
+    width: 12px;
+    margin-right: 4px;
+  }
+
+  .blueBar {
+    width: 12px;
+    margin-right: 4px;
+  }
+
+  .blueBar_1 {
+    height: 18px;
+  }
+
+  .blueBar_2 {
+    height: 28px;
+  }
+
+  .blueBar_3 {
+    height: 32px;
+  }
+
+  .blackBar_1 {
+    height: 36px;
+  }
+
+  .blackBar_2 {
+    height: 50px;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .container {
+    padding: 6px 8px;
+  }
+
+  .price {
+    font-size: 18px;
+  }
+
+  .image {
+    width: 16px;
+    height: 16px;
+    padding: 3px;
+    border-radius: 50px;
+  }
+
+  .blackBar {
+    width: 10px;
+    margin-right: 4px;
+    border-radius: 4px;
+  }
+
+  .blueBar {
+    width: 10px;
+    margin-right: 4px;
+    border-radius: 4px;
+  }
+
+  .blueBar_1 {
+    height: 15px;
+  }
+
+  .blueBar_2 {
+    height: 25px;
+  }
+
+  .blueBar_3 {
+    height: 28px;
+  }
+
+  .blackBar_1 {
+    height: 32px;
+  }
+
+  .blackBar_2 {
+    height: 45px;
+  }
+}

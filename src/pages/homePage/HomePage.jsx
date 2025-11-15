@@ -26,13 +26,17 @@ function HomePage() {
 
   const [showLoanSeekerRegistrationPage, setShowLoanSeekerRegistrationPage] =
     useState(false);
+
+  const [makeHeroSectionBlurIFMenuOpen, setMakeHeroSectionBlurIFMenuOpen] =
+    useState(false);
   useEffect(() => {
     if (
       isLoginVisible ||
       isRegistrationPageVisible ||
       showRegsitrationOption ||
       showLoanProviderRegistrationPage ||
-      showLoanSeekerRegistrationPage
+      showLoanSeekerRegistrationPage ||
+      makeHeroSectionBlurIFMenuOpen
     ) {
       document.body.style.overflow = 'hidden';
     } else {
@@ -44,6 +48,7 @@ function HomePage() {
     showRegsitrationOption,
     showLoanProviderRegistrationPage,
     showLoanSeekerRegistrationPage,
+    makeHeroSectionBlurIFMenuOpen,
   ]);
 
   return (
@@ -87,8 +92,11 @@ function HomePage() {
       <NavBar
         setIsLoginVisible={setIsLoginVisible}
         setShowRegsitrationOption={setShowRegsitrationOption}
+        setMakeHeroSectionBlurIFMenuOpen={setMakeHeroSectionBlurIFMenuOpen}
       />
-      <HeaderHero />
+      <HeaderHero
+        makeHeroSectionBlurIFMenuOpen={makeHeroSectionBlurIFMenuOpen}
+      />
       <HomeScreenSecondSection />
       <HomeScreenThirdSection />
       <HomeScreenFourthSection />

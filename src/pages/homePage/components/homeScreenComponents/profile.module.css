@@ -85,3 +85,214 @@
   display: flex;
   align-items: center;
 }
+
+@media screen and (max-width: 1360px) {
+  .profileDescription {
+    width: 356px;
+    height: 310px;
+  }
+  .profileDescription p {
+    font-size: 18px;
+  }
+
+  .locationIcon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media screen and (max-width: 1260px) {
+  .profileDescription {
+    width: 326px;
+    height: 310px;
+  }
+  .profileDescription p {
+    font-size: 16px;
+  }
+
+  .locationIcon {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media screen and (max-width: 1120px) {
+  .profileDescription {
+    width: 310px;
+    height: 310px;
+  }
+  .profileDescription p {
+    font-size: 16px;
+  }
+
+  .locationIcon {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media screen and (max-width: 1080px) {
+  .profileDescription {
+    width: 270px;
+    height: 270px;
+  }
+}
+
+@media screen and (max-width: 730px) {
+  .profile {
+    padding: 18px;
+  }
+
+  .profileDescription {
+    width: 280px;
+    height: 250px;
+  }
+  .profileDescription p {
+    font-size: 14px;
+  }
+
+  .starIcon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .locationIcon {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  .profileImg {
+    width: 26px;
+    height: 26px;
+    margin-bottom: 4px;
+  }
+
+  .name {
+    font-size: 12px;
+  }
+
+  .profession {
+    font-size: 12px;
+  }
+
+  .status {
+    font-size: 14px;
+  }
+
+  .status span {
+    font-size: 14px;
+    padding: 4px;
+    margin-right: 8px;
+  }
+
+  .profile {
+    padding: 18px;
+  }
+
+  .profileDescription {
+    width: 250px;
+    height: 190px;
+    padding: 16px;
+  }
+
+  .rating {
+    margin-bottom: 6px;
+  }
+
+  .profileDescription p {
+    font-size: 12px;
+    margin-bottom: 14px;
+  }
+
+  .starIcon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .locationIcon {
+    width: 14px;
+    height: 14px;
+  }
+
+  .location span {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 490px) {
+  .profileImg {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 4px;
+  }
+
+  .name {
+    font-size: 8px;
+  }
+
+  .profession {
+    font-size: 8px;
+  }
+
+  .status {
+    font-size: 12px;
+  }
+
+  .status span {
+    font-size: 10px;
+    padding: 2px;
+    margin-right: 8px;
+  }
+
+  .profile {
+    padding: 12px;
+  }
+
+  .profileDescription {
+    width: 210px;
+    height: 150px;
+    padding: 12px;
+  }
+  .profileDescription p {
+    font-size: 8px;
+  }
+
+  .starIcon {
+    width: 12px;
+    height: 12px;
+  }
+
+  .locationIcon {
+    width: 12px;
+    height: 12px;
+  }
+
+  .location span {
+    font-size: 10px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .profileDescription {
+    width: 160px;
+    height: 140px;
+  }
+
+  .rating {
+    margin-bottom: 2px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .profile {
+    border-radius: 12px;
+  }
+
+  .profileDescription {
+    width: 130px;
+    height: 140px;
+    border-radius: 10px;
+  }
+}

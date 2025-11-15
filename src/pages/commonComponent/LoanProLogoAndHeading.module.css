@@ -13,3 +13,14 @@
   width: 20px;
   height: 24px;
 }
+@media screen and (max-width: 515px) {
+  .flexforHeading h2 {
+    font-size: 24px;
+    margin-left: 4px;
+  }
+
+  .flexforHeading img {
+    width: 24px;
+    height: 27px;
+  }
+}

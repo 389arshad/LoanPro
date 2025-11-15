@@ -27,3 +27,73 @@
 .post {
   color: rgba(65, 63, 63, 0.574);
 }
+
+@media screen and (max-width: 1330px) {
+  .userListContainer {
+    font-size: 10px;
+  }
+
+  .userImageAndNameContainer {
+    display: flex;
+    margin-right: 0;
+  }
+
+  .status {
+    margin-left: 0;
+  }
+
+  .userListContainer {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+@media screen and (max-width: 1030px) {
+  .image {
+    width: 30px;
+    height: 30px;
+  }
+
+  .userListContainer {
+    font-size: 8px;
+  }
+
+  .userImageAndNameContainer {
+    display: flex;
+    margin-right: 0;
+  }
+
+  .status {
+    margin-left: 0;
+  }
+
+  .userListContainer {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  .image {
+    width: 26px;
+    height: 26px;
+  }
+
+  .userListContainer {
+    font-size: 8px;
+  }
+
+  .userImageAndNameContainer {
+    display: flex;
+    margin-right: 0;
+  }
+
+  .status {
+    margin-left: 0;
+  }
+
+  .userListContainer {
+    display: flex;
+    justify-content: space-between;
+  }
+}

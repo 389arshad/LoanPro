@@ -1,10 +1,17 @@
+import LoanProLogoAndHeading from '../../../commonComponent/LoanProLogoAndHeading';
 import styles from './Footer.module.css';
 import FooterNavItems from './FooterNavItems';
 function Footer() {
   return (
     <div className={styles.footer}>
+      <div className={styles.loanProLogoAndSocialMediaIcons}>
+        <LoanProLogoAndHeading />
+        <img src='/icons/x.jpg' alt='' className={styles.img} />
+        <img src='/icons/instagram.png' alt='' className={styles.img} />
+        <img src='/icons/youtube.png' alt='' className={styles.img} />
+      </div>
       <div className={styles.signUpContainer}>
-        <h4>Subscribe to our update</h4>
+        <h4>Subscribe to our updates</h4>
         <div className={styles.btnContainer}>
           <input type='text' className={styles.input} />
           <button className={styles.btn}>Sign up</button>

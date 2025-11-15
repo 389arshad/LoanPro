@@ -1,5 +1,3 @@
-
-
 .homeScreenSecondSection {
   background-color: var(--secondSectionBg);
   display: flex;
@@ -27,4 +25,100 @@
   /* margin-bottom: 20px; */
   display: flex;
   column-gap: 60px;
+}
+
+@media screen and (max-width: 1220px) {
+  .secondSectionHeading {
+    font-size: 50px;
+  }
+
+  .phoneContainer {
+    column-gap: 45px;
+  }
+
+  .para {
+    font-size: 22px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .phoneContainer {
+    column-gap: 30px;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  .homeScreenSecondSection {
+    padding: 40px 0;
+  }
+
+  .secondSectionHeading {
+    font-size: 40px;
+  }
+
+  .phoneContainer {
+    column-gap: 30px;
+    margin-top: 80px;
+  }
+
+  .para {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .secondSectionHeading {
+    font-size: 34px;
+  }
+
+  .phoneContainer {
+    column-gap: 24px;
+    margin-top: 70px;
+  }
+
+  .para {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .phoneContainer {
+    column-gap: 18px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .homeScreenSecondSection {
+    padding: 25px;
+  }
+
+  .phoneContainer {
+    column-gap: 14px;
+    margin-top: 60px;
+  }
+
+  .secondSectionHeading {
+    font-size: 26px;
+    margin-bottom: 4px;
+  }
+
+  .para {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .phoneContainer {
+    column-gap: 10px;
+    margin-top: 50px;
+  }
+
+  .secondSectionHeading {
+    font-size: 22px;
+  }
+
+  .para {
+    font-size: 10px;
+  }
 }

@@ -1,9 +1,11 @@
 import EditFormHeading from '../LoanProvider/component/EditFormHeading';
-import styles from './LoanSeekerProfleEditCommonStyle.module.css';
+import styles from './LoanSeekerEmploymentAndIncome.module.css';
 function LoanSeekerEmploymentAndIncome() {
   return (
     <div className={styles.widthOfTheFormContainer}>
-      <EditFormHeading>Edit Your Profile</EditFormHeading>
+      <div className={styles.editPageHeading}>
+        <EditFormHeading>Edit Your Profile</EditFormHeading>
+      </div>
       <form>
         <div className={styles.inputFieldAndLabelConatiner}>
           <label htmlFor='name' className={styles}>

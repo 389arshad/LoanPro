@@ -1,0 +1,59 @@
+.flexforHeading {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.flexforHeading h2 {
+  font-size: 26px;
+  margin-left: 4px;
+}
+
+.headingColor {
+  color: white;
+}
+
+.flexforHeading img {
+  width: 26px;
+  height: 36px;
+}
+
+@media screen and (max-width: 1024px) {
+  .flexforHeading h2 {
+    font-size: 24px;
+    margin-left: 4px;
+  }
+
+  .flexforHeading img {
+    width: 23px;
+    height: 32px;
+  }
+}
+
+@media screen and (max-width: 590px) {
+  .flexforHeading {
+    margin-bottom: 0;
+  }
+
+  .flexforHeading h2 {
+    color: white;
+    font-size: 21px;
+  }
+
+  .flexforHeading img {
+    width: 20px;
+    height: 29px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .flexforHeading h2 {
+    color: white;
+    font-size: 19px;
+  }
+
+  .flexforHeading img {
+    width: 18px;
+    height: 27px;
+  }
+}

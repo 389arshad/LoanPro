@@ -5,13 +5,18 @@ import styles from './LoanSearchPage.module.css';
 function LoanSeekerPage() {
   return (
     <div className={styles.searchPageContainer}>
-      <LoanProHeadingAndIcon />
-      <div className={styles.headingContainer}>
-        <h1>find your perfect loan provider</h1>
-        <p>
-          Compare rates and terms from top lenders to find the best loan for
-          your needs
-        </p>
+      <div className={styles.forMobileView}>
+        <div className={styles.iconAndHeadingContainer}>
+          <LoanProHeadingAndIcon />
+          <img src='/icons/hamburger.png' alt='' />
+        </div>
+        <div className={styles.headingContainer}>
+          <h1>find your perfect loan provider</h1>
+          <p>
+            Compare rates and terms from top lenders to find the best loan for
+            your needs
+          </p>
+        </div>
       </div>
       <div className={styles.searchInputFieldContainer}>
         <div className={styles.inputFieldAndIconContainer}>

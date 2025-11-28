@@ -71,7 +71,6 @@ function LoginForm({
           >
             Sign in
           </button>
-          ;
         </form>
         <div className={styles.registerHereContainer}>
           <p>Don't have an acount yet?</p>

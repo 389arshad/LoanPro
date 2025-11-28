@@ -156,3 +156,30 @@
   font-weight: 500;
   color: var(--primaryColor);
 }
+
+@media screen and (max-width: 390px) {
+  .registrationPageContainer {
+    width: 320px;
+    padding: 20px;
+  }
+
+  .inputAndIconsContainer input {
+    padding: 8px 14px;
+    border-radius: 8px;
+    padding-left: 30px;
+  }
+
+  .icon {
+    width: 15px;
+    height: 15px;
+    left: 8px;
+    top: 50%;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .registrationPageContainer {
+    width: 300px;
+    padding: 20px;
+  }
+}

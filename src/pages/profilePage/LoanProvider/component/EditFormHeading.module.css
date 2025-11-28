@@ -2,7 +2,7 @@
   display: flex;
   align-items: center;
   height: fit-content;
-  column-gap: 4px;
+  column-gap: 6px;
   margin-bottom: 16px;
 }
 
@@ -18,4 +18,16 @@
 .headingContainer h3 {
   line-height: 1;
   /* align-self: flex-end; */
+}
+
+@media screen and (max-width: 650px) {
+  .headingContainer h3 {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 520px) {
+  .headingContainer h3 {
+    font-size: 18px;
+  }
 }

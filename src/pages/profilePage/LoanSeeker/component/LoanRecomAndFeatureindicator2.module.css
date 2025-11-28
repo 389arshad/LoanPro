@@ -1,0 +1,33 @@
+.indicatorStyle {
+  padding: 4px 10px;
+  background-color: var(--primaryColor);
+  color: white;
+  text-transform: capitalize;
+  width: max-content;
+  border-radius: 50px;
+  font-size: 14px;
+}
+
+@media screen and (max-width: 1150px) {
+  .indicatorStyle {
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 1022px) {
+  .indicatorStyle {
+    font-size: 10px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .indicatorStyle {
+    margin-top: 0;
+  }
+}
+
+@media screen and (max-width: 590px) {
+  .indicatorStyle {
+    display: none;
+  }
+}

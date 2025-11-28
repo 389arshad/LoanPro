@@ -5,7 +5,10 @@ function LoanProviderProfile() {
   const navigate = useNavigate();
   return (
     <div className={Styles.profileParentContainer}>
-      <LoanProHeadingAndIcon />
+      <div className={Styles.headingAndIconComponentContainer}>
+        <LoanProHeadingAndIcon />
+      </div>
+      <div className={Styles.mobileView}></div>
       <div className={Styles.profileContainer}>
         <div className={Styles.profileImageAndNameContainer}>
           <img src='/images/user-1.jpg' alt='' className={Styles.profileImg} />
@@ -33,6 +36,12 @@ function LoanProviderProfile() {
       </div>
       <div className={Styles.btnAndIconContainer}>
         <div className={Styles.btn}>Go to dashboard</div>
+        <div
+          className={Styles.editBtn}
+          onClick={() => navigate('./edit', { replace: true })}
+        >
+          Edit Details
+        </div>
         <img
           src='./icons/pen.png'
           alt=''

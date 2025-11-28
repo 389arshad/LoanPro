@@ -3,7 +3,9 @@ import styles from './CompanyEdit.module.css';
 function CompanyEdit() {
   return (
     <div className={styles.companyEditContainer}>
-      <EditFormHeading>Edit Your Profile</EditFormHeading>
+      <div className={styles.editPageHeading}>
+        <EditFormHeading>Edit Your Profile</EditFormHeading>
+      </div>
       <form className={styles.companyDetailsForm}>
         <div className={styles.inputFieldAndLabelConatiner}>
           <label htmlFor='name' className={styles}>

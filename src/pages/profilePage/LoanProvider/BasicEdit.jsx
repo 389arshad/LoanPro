@@ -1,16 +1,33 @@
 import EditFormHeading from './component/EditFormHeading';
-import styles from './BasicEdit.module.css';
+// import styles from './BasicEdit.module.css';
+import styles from '../LoanSeeker/LoanSeekerProfleEditCommonStyle.module.css';
 function BasicEdit() {
   return (
-    <div>
-      <EditFormHeading>Edit Your Profile</EditFormHeading>
-      <div className={styles.profileImageResetConatainer}>
-        <img src='/images/user-1.jpg' alt='' />
-        <button className={styles.plusBtn}>
-          <img src='./icons/plus.png' alt='' />
-          Upload new picture
-        </button>
-        <button>remove</button>
+    <div className={styles.basicEditContainer}>
+      <div className={styles.headingAndProfileResetContainer}>
+        <div className={styles.headingAndIconContainer}>
+          <EditFormHeading>Edit Your Profile</EditFormHeading>
+          <img
+            src='/icons/hamburger.png'
+            alt=''
+            className={styles.hamburgerIcon}
+          />
+        </div>
+        <div className={styles.profileImageResetConatainer}>
+          <img
+            src='/images/user-2.jpg'
+            alt=''
+            className={styles.profileImage}
+          />
+          <div className={styles.btnContainer}>
+            <button className={styles.plusBtn}>
+              <img src='/icons/plus.png' alt='' />
+              Upload new picture
+            </button>
+            <button>remove</button>
+          </div>
+        </div>
+        <h2 className={styles.editProfileHeading}>Basic Details</h2>
       </div>
       <form>
         <div className={styles.inputFieldAndLabelConatiner}>

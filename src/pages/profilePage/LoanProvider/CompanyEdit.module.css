@@ -28,3 +28,18 @@
 .companyEditContainer {
   width: 350px;
 }
+
+@media screen and (max-width: 650px) {
+  .editPageHeading {
+    display: none;
+  }
+
+  .companyEditContainer {
+    padding: 18px;
+  }
+
+  .companyDetailsForm {
+    max-width: 380px;
+    margin: 0 auto;
+  }
+}

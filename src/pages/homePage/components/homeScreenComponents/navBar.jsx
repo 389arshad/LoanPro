@@ -68,13 +68,21 @@ function NavBar({
           <div className={styles.LogRegBtnContainer}>
             <div
               className={styles.login}
-              onClick={() => setIsLoginVisible((e) => !e)}
+              onClick={() => {
+                setIsLoginVisible((e) => !e);
+                setDisplayOrHideNavItems(false);
+                setMakeHeroSectionBlurIFMenuOpen(false);
+              }}
             >
               Login <span className={styles.arrowStyle}>&rarr;</span>
             </div>
             <div
               className={styles.registerbtn}
-              onClick={() => setShowRegsitrationOption(true)}
+              onClick={() => {
+                setShowRegsitrationOption(true);
+                setDisplayOrHideNavItems(false);
+                setMakeHeroSectionBlurIFMenuOpen(false);
+              }}
             >
               Register Now
             </div>

@@ -5,6 +5,10 @@
   margin-bottom: 18px;
 }
 
+.hamburgerIcon {
+  display: none;
+}
+
 .profileImageResetConatainer img {
   width: 54px;
   height: 54px;
@@ -20,6 +24,13 @@
   border: 0.5px solid rgb(160, 157, 157);
   background-color: white;
   margin-right: 10px;
+  text-transform: capitalize;
+}
+
+.btnContainer {
+  display: flex;
+  align-items: center;
+  column-gap: 4px;
 }
 
 .activeBtn {
@@ -72,5 +83,93 @@
 .plusBtn {
   display: flex;
   align-items: center;
+  justify-content: center;
   /* column-gap: 4px; */
+}
+
+.widthOfTheFormContainer {
+  width: 350px;
+}
+
+@media screen and (max-width: 650px) {
+  .basicEditContainer {
+    width: 100%;
+  }
+
+  .headingAndIconContainer {
+    display: flex;
+  }
+
+  .hamburgerIcon {
+    width: 24px;
+    height: 24px;
+    display: block;
+    margin-left: auto;
+  }
+
+  .headingAndProfileResetContainer {
+    padding: 18px;
+    background-color: var(--secondSectionBg);
+  }
+
+  .profileImageResetConatainer {
+    width: 100%;
+  }
+
+  .profileImageResetConatainer .profileImage {
+    width: 110px;
+    height: 110px;
+  }
+
+  .btnContainer {
+    margin-left: 12px;
+    flex-direction: column;
+    max-width: 300px;
+    align-items: flex-start;
+    row-gap: 8px;
+  }
+
+  .btnContainer .plusBtn {
+    background-color: var(--primaryColor);
+    color: white;
+  }
+
+  .btnContainer button {
+    width: 100%;
+  }
+
+  .editProfileHeading {
+    display: block;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: -12px;
+  }
+
+  .basicEditContainer form {
+    padding: 18px;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 520px) {
+  .profileImageResetConatainer .profileImage {
+    width: 80px;
+    height: 80px;
+  }
+
+  .btnContainer button {
+    padding: 8px;
+  }
+
+  .editProfileHeading {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .hamburgerIcon {
+    width: 20px;
+    height: 20px;
+  }
 }

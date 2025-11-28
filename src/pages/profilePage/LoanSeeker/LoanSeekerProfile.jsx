@@ -53,6 +53,10 @@ function LoanSeekerProfile() {
             <span>Education, Home Renovation</span>
           </div>
         </div>
+        <div className={styles.btnContainer}>
+          <button className={styles.reqBtn}>Request a Loan</button>
+          <button className={styles.editBtn}>Edit Details</button>
+        </div>
       </div>
     </div>
   );

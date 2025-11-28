@@ -79,3 +79,17 @@
   border: none;
   border-radius: 20px;
 }
+
+@media screen and (max-width: 380px) {
+  .registerOptionChild {
+    padding: 20px;
+    width: 320px;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .registerOptionChild {
+    padding: 16px;
+    width: 300px;
+  }
+}

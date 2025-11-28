@@ -17,3 +17,27 @@
   width: 26px;
   height: 36px;
 }
+
+@media screen and (max-width: 1024px) {
+  .flexforHeading h2 {
+    font-size: 24px;
+    margin-left: 4px;
+  }
+
+  .flexforHeading img {
+    width: 23px;
+    height: 32px;
+  }
+}
+
+/* @media screen and (max-width: 850px) {
+  .flexforHeading h2 {
+    font-size: 21px;
+    color: white;
+  }
+
+  .flexforHeading img {
+    width: 20px;
+    height: 30px;
+  }
+} */

@@ -1,19 +1,27 @@
-import LoanProHeadingAndIcon from '../component/LoanProHeadingAndIcon';
+import LoanProHeadingAndIcon2 from '../component/LoanProHeadingAndIcon2';
 import LoanRecomAndFeatureindicator from './component/LoanRecomAndFeatureindicator';
+import LoanRecomAndFeatureindicator2 from './component/LoanRecomAndFeatureindicator2';
 import styles from './LoanPostDetails.module.css';
 function LoanPostDetails() {
   return (
     <div className={styles.loanPostDetailsContainer}>
       <div className={styles.loanPostDetailsContainerChild}>
-        <div className={styles.heading}>
-          <LoanProHeadingAndIcon />
-          <LoanRecomAndFeatureindicator>
-            Recommended
-          </LoanRecomAndFeatureindicator>
-        </div>
-        <div className={styles.loanHeading}>
-          <h2>Loan Details</h2>
-          <p>All Information Regards the loan quote</p>
+        <div className={styles.headingContainer}>
+          <div className={styles.heading}>
+            <LoanProHeadingAndIcon2 />
+            <LoanRecomAndFeatureindicator2>
+              Recommended
+            </LoanRecomAndFeatureindicator2>
+            <img
+              src='/icons/hamburger-2.png'
+              alt=''
+              className={styles.hamIcon}
+            />
+          </div>
+          <div className={styles.loanHeading}>
+            <h2>Loan Details</h2>
+            <p>All Information Regards the loan quote</p>
+          </div>
         </div>
         <div className={styles.loanDetails}>
           <h3>loan provider</h3>
@@ -68,7 +76,7 @@ function LoanPostDetails() {
         </div>
         <div className={styles.requirement}>
           <h3>Requirement</h3>
-          <div>
+          <div className={styles.requirementDetailsContainers}>
             <div className={styles.requirement_1}>
               <h4>Min Credit Score</h4>
               <p>650+</p>
@@ -79,6 +87,7 @@ function LoanPostDetails() {
             </div>
           </div>
         </div>
+        <button className={styles.applyNowBtn}>Apply Now</button>
       </div>
       <div className={styles.postImgContainer}>
         <img src='/images/laptopUsing.png' alt='' />

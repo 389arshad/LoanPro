@@ -1,10 +1,12 @@
 import EditFormHeading from './component/EditFormHeading';
 import LoanDetails from './component/LoanDetails';
-
+import styles from '../LoanSeeker/LoanSeekerLoanHistory.module.css';
 function LoanHistory() {
   return (
-    <div>
-      <EditFormHeading>Loan History</EditFormHeading>
+    <div className={styles.loanHistoryContainer}>
+      <div className={styles.editPageHeading}>
+        <EditFormHeading>Loan History</EditFormHeading>
+      </div>
       <LoanDetails
         loanProvidedDate={'Fanuary-03'}
         loanAmount={25000}

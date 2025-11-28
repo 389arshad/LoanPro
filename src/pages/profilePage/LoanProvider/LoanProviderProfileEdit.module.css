@@ -14,3 +14,65 @@
 .removeUnderline {
   text-decoration: none;
 }
+
+.displayOrNotHeading {
+  display: none;
+}
+
+.heading {
+  display: none;
+}
+
+.hamburgerIcon {
+  display: none;
+}
+
+.backGroundColor {
+  background-color: var(--primaryColor);
+}
+
+@media screen and (max-width: 650px) {
+  .btnAndEditDetailsFormContainere div:last-child {
+    width: 100%;
+  }
+  .editProfileContainer {
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .topHeaderOfMobileView {
+    padding: 24px 18px;
+    padding-bottom: 18px;
+    background-color: var(--secondSectionBg);
+  }
+
+  .displayOrNotHeading {
+    display: block;
+  }
+
+  .btnContainer {
+    display: none;
+  }
+
+  .displayOrNot {
+    display: none;
+  }
+
+  .loanProHeadingAndCloseIconContainer {
+    display: flex;
+  }
+
+  .heading {
+    display: block;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 40px;
+  }
+
+  .hamburgerIcon {
+    display: block;
+    width: 24px;
+    height: 24px;
+    margin-left: auto;
+  }
+}

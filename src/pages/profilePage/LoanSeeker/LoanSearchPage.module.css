@@ -2,6 +2,12 @@
   padding: 58px 80px;
 }
 
+.iconAndHeadingContainer img {
+  width: 24px;
+  height: 24px;
+  display: none;
+}
+
 .headingContainer h1 {
   color: var(--darkGreen);
   font-size: 44px;
@@ -73,4 +79,128 @@
   column-gap: 60px;
   flex-wrap: wrap;
   row-gap: 20px;
+}
+
+@media screen and (max-width: 1022px) {
+  .searchPageContainer {
+    padding: 46px 60px;
+  }
+
+  .headingContainer h1 {
+    font-size: 36px;
+    margin-bottom: 4px;
+  }
+
+  .categroyContainer {
+    column-gap: 20px;
+  }
+
+  .loanPostContainer {
+    column-gap: 40px;
+  }
+}
+
+@media screen and (max-width: 962px) {
+  .loanPostContainer {
+    justify-content: center;
+  }
+
+  .heading5 {
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 795px) {
+  .searchPageContainer {
+    padding: 0;
+  }
+
+  .iconAndHeadingContainer {
+    display: flex;
+    margin-bottom: 40px;
+  }
+
+  .iconAndHeadingContainer img {
+    display: block;
+    margin-left: auto;
+  }
+
+  .forMobileView {
+    padding: 18px;
+    padding-top: 30px;
+    background-color: var(--secondSectionBg);
+  }
+
+  .categroyContainer {
+    display: none;
+  }
+
+  .searchInputFieldContainer {
+    padding: 0 30px;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 0;
+    border: none;
+  }
+
+  .loanPostContainer {
+    margin-top: 10px;
+  }
+
+  .loanProviderListContainer {
+    padding: 24px 30px;
+    padding-top: 0;
+    margin-top: 10px;
+  }
+}
+
+@media screen and (max-width: 630px) {
+  .headingContainer h1 {
+    font-size: 26px;
+  }
+
+  .headingContainer p {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 530px) {
+  .headingContainer h1 {
+    font-size: 22px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .headingContainer h1 {
+    font-size: 19px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .iconAndHeadingContainer img {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  .searchInputFieldContainer {
+    padding: 0 20px;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 0;
+    border: none;
+  }
+
+  .loanProviderListContainer {
+    padding: 24px 20px;
+    padding-top: 0;
+  }
+}
+
+@media screen and (max-width: 370px) {
+  .loanProviderListContainer {
+    padding: 24px 8px;
+    padding-top: 0;
+  }
 }

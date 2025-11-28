@@ -1,0 +1,66 @@
+.inputFieldAndLabelConatiner {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+  margin-bottom: 14px;
+}
+
+.inputFieldAndLabelConatiner input {
+  padding: 10px 10px;
+  outline: 0.3px solid rgb(159, 155, 155);
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.inputFieldAndLabelConatiner input:focus {
+  outline: 2px solid var(--primaryColor);
+}
+
+.inputFieldAndLabelConatiner label {
+  color: rgb(59, 58, 58);
+}
+
+.bio {
+  padding: 10px 10px;
+  outline: 0.3px solid rgb(159, 155, 155);
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.bio:focus {
+  outline: 2px solid var(--primaryColor);
+}
+
+.plusBtn img {
+  width: 12px;
+  height: 12px;
+  margin-right: 8px;
+}
+
+.plusBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* column-gap: 4px; */
+}
+
+.widthOfTheFormContainer {
+  width: 350px;
+}
+
+@media screen and (max-width: 650px) {
+  .widthOfTheFormContainer {
+    padding: 18px;
+  }
+
+  .editPageHeading {
+    display: none;
+  }
+
+  .widthOfTheFormContainer form {
+    max-width: 380px;
+    margin: 0 auto;
+  }
+}

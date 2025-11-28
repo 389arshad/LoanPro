@@ -1,0 +1,9 @@
+@media screen and (max-width: 650px) {
+  .editPageHeading {
+    display: none;
+  }
+
+  .loanHistoryContainer {
+    padding: 18px;
+  }
+}

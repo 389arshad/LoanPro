@@ -2,7 +2,7 @@ import axios from 'axios';
 import { toast } from 'react-toastify';
 
 const instance = axios.create({
-  baseURL: 'http://helpful-gentleness-production-ebe8.up.railway.app:8082',
+  baseURL: 'https://helpful-gentleness-production-ebe8.up.railway.app:8082',
 });
 
 instance.interceptors.request.use(

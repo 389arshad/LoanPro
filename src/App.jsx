@@ -1,7 +1,13 @@
+import { ToastContainer } from 'react-toastify';
 import AppLayout from './AppLayout';
 
 function App() {
-  return <AppLayout />;
+  return (
+    <>
+      <ToastContainer />
+      <AppLayout />
+    </>
+  );
 }
 
 export default App;

@@ -1,0 +1,48 @@
+.EditAndNextBtnContainer {
+  display: flex;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+.transitionToBtnContainer {
+  transition: all;
+  transition-duration: 0.5s;
+}
+
+.btnContainer {
+  padding: 6px 16px;
+  background-color: var(--primaryColor);
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.editBtn {
+  color: red;
+}
+
+.backAndNextBtnContainer {
+  margin-left: auto;
+}
+
+.backBtn {
+  color: yellow;
+}
+
+.nextBtn {
+  color: white;
+  margin-left: 8px;
+}
+
+.hideTheBtn {
+  transform: translateY(-10px);
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media screen and (max-width: 650px) {
+  .backAndNextBtnContainer:last-child {
+    width: max-content !important;
+  }
+}

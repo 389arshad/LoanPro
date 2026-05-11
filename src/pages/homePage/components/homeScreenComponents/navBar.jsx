@@ -1,6 +1,7 @@
 import { NavLink } from 'react-router-dom';
 import styles from './navBar.module.css';
-import { useState } from 'react';
+import { useContext, useState } from 'react';
+import { AuthenticationContext } from '../../../authContext/getUseContext';
 
 function NavBar({
   setIsLoginVisible,
@@ -8,7 +9,7 @@ function NavBar({
   setMakeHeroSectionBlurIFMenuOpen,
 }) {
   const [displayOrHideNavItems, setDisplayOrHideNavItems] = useState(false);
-
+  const { isAuthenticated } = useContext(AuthenticationContext);
   return (
     <div className={styles.navParentDiv}>
       <div className={styles.nav}>
@@ -69,9 +70,11 @@ function NavBar({
             <div
               className={styles.login}
               onClick={() => {
-                setIsLoginVisible((e) => !e);
+                setIsLoginVisible(() => {
+                  return isAuthenticated ? false : true;
+                });
                 setDisplayOrHideNavItems(false);
-                setMakeHeroSectionBlurIFMenuOpen(false);
+                setMakeHeroSectionBlurIFMenuOpen(true);
               }}
             >
               Login <span className={styles.arrowStyle}>&rarr;</span>
@@ -81,7 +84,7 @@ function NavBar({
               onClick={() => {
                 setShowRegsitrationOption(true);
                 setDisplayOrHideNavItems(false);
-                setMakeHeroSectionBlurIFMenuOpen(false);
+                setMakeHeroSectionBlurIFMenuOpen(true);
               }}
             >
               Register Now

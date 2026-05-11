@@ -5,7 +5,7 @@ import {
 } from 'react-router-dom';
 import HomePage from './pages/homePage/HomePage';
 import BasicEdit from './pages/profilePage/LoanProvider/BasicEdit';
-import CompanyEdit from './pages/profilePage/LoanProvider/CompanyEdit';
+// import CompanyEdit from './pages/profilePage/LoanProvider/AddressEdit';
 import LoanHistory from './pages/profilePage/LoanProvider/LoanHistory';
 import { createContext, lazy, Suspense } from 'react';
 import PageLoadingAnimation from './pages/commonComponent/PageLoadingAnimation';
@@ -32,11 +32,28 @@ import LoanRequestNotification from './pages/dashboard/loanProviderDashboard/loa
 import MessageNotification from './pages/dashboard/loanProviderDashboard/loanProviderNotificationPages/MessageNotification';
 import AggrementNotification from './pages/dashboard/loanProviderDashboard/loanProviderNotificationPages/AggrementNotification';
 import LoanPostDetails from './pages/profilePage/LoanSeeker/LoanPostDetails';
-import PageNotFountError from './pages/errorsPages/PageNotFountError';
+import PageNotFountError from './pages/errorsPages/ErrorPage';
 import ContactPage from './pages/contactPage/ContactPage';
 import PageToDisplayAfterUserSubmitContactEmailMessage from './pages/contactPage/PageToDisplayAfterUserSubmitContactEmailMessage';
 import PageToDisplayAfterSuccessfulDocSubmitting from './pages/dashboard/loanSeekerDashboard/PageToDisplayAfterSuccessfulDocSubmitting';
 import SuccessfulPaymentPage from './pages/SuccessfulPaymentPage/SuccessfulPaymentPage';
+import AuthContext from './pages/authContext/AuthContext';
+import ProtectedRouteForLoanSeeker from './pages/protectedRoute/ProtectedRouteForLoanSeeker';
+import RouteLayout from './RouteLayout';
+import ErrorPage from './pages/errorsPages/ErrorPage';
+import { loanProviderRegistrationAction } from './pages/homePage/components/homeScreenComponents/actionFunctons/actionFunctionForLoanSeekerAndProvider';
+import ProtectedRouteForLoanProvider from './pages/protectedRoute/ProtectedRouteForLoanProvider';
+import {
+  loadLoanSeekerProfileData,
+  loanSeekerDetailsLoader,
+} from './pages/profilePage/LoanSeeker/loaderFunctionForLoanSeeker';
+import { updateLoanSeekerDetailsAction } from './pages/profilePage/LoanSeeker/loanSeekerProfileEditActionFun';
+import {
+  loanProviderDetailsLoader,
+  loanProviderProfileDataLoader,
+} from './pages/profilePage/LoanProvider/loadersFunctionsForLoanProvider';
+import AddressEdit from './pages/profilePage/LoanProvider/AddressEdit';
+import { updateLoanProviderDetailsAction } from './pages/profilePage/LoanProvider/actionFunctionForLoanProvider';
 const LoanSearchPage = lazy(
   () => import('./pages/profilePage/LoanSeeker/LoanSearchPage')
 );
@@ -63,172 +80,203 @@ const ProviderContext = createContext();
 const router = createBrowserRouter([
   {
     path: '/',
-    element: <HomePage />,
-  },
-  {
-    path: '/loanProviderProfile',
-    element: <LoanProviderProfile />,
-  },
-  {
-    path: '/loanProviderProfile/edit',
-    element: <LoanProviderProfileEdit />,
+    element: <RouteLayout />,
+    errorElement: <ErrorPage />,
     children: [
       {
         index: true,
-        element: <Navigate to='./basic' />,
+        element: <HomePage />,
+        action: loanProviderRegistrationAction,
       },
       {
-        path: '/loanProviderProfile/edit/basic',
-        element: <BasicEdit />,
-      },
-      {
-        path: '/loanProviderProfile/edit/company',
-        element: <CompanyEdit />,
-      },
-      {
-        path: '/loanProviderProfile/edit/loansHistory',
-        element: <LoanHistory />,
-      },
-    ],
-  },
-  {
-    path: '/loanSeekerProfile',
-    element: <LoanSeekerProfile />,
-  },
-  {
-    path: '/loanSeekerProfile/edit',
-    element: <LoanSeekerProfileEdit />,
-    children: [
-      {
-        index: true,
-        element: <Navigate to='./basic' />,
-      },
-      {
-        path: '/loanSeekerProfile/edit/basic',
-        element: <LoanSeekerBasciEdit />,
-      },
-      {
-        path: '/loanSeekerProfile/edit/employmentIncome',
-        element: <LoanSeekerEmploymentAndIncome />,
-      },
-      {
-        path: '/loanSeekerProfile/edit/residentDetails',
-        element: <LoanSeekerResidentDetails />,
-      },
-      {
-        path: '/loanSeekerProfile/edit/loanHistory',
-        element: <LoanSeekerLoanHistory />,
-      },
-    ],
-  },
-  {
-    path: '/loanSearch',
-    element: <LoanSearchPage />,
-  },
-  {
-    path: '/loanSearch/loanPostDetails',
-    element: <LoanPostDetails />,
-  },
-  {
-    path: '/loanSeekerDashBoard',
-    element: <LoanSeekerDashboard />,
-    children: [
-      {
-        index: true,
-        element: <Navigate to={'/loanSeekerDashBoard/overView'} replace />,
-      },
-      { path: '/loanSeekerDashBoard/overView', element: <OverView /> },
-      {
-        path: '/loanSeekerDashBoard/checkEligibility',
-        element: <CheckEligibility />,
-      },
-      { path: '/loanSeekerDashBoard/messages', element: <Messages /> },
-      {
-        path: '/loanSeekerDashBoard/uploadDocuments',
-        element: <UploadDocumentPage />,
-      },
-      {
-        path: '/loanSeekerDashBoard/notification',
-        element: <Notification />,
-      },
-    ],
-  },
-  {
-    path: '/afterSuccessfullFormSubmition',
-    element: <PageToDisplayAfterSuccessfulDocSubmitting />,
-  },
-  {
-    path: '/successfulPayment',
-    element: <SuccessfulPaymentPage />,
-  },
-  {
-    path: '/loanProviderDashboard',
-    element: <LoanProviderDashboard />,
-    children: [
-      {
-        index: true,
-        element: <Navigate to={'/loanProviderDashboard/dashboard'} replace />,
-      },
-      {
-        path: '/loanProviderDashboard/dashboard',
-        element: <Dashboard />,
-      },
-      {
-        path: '/loanProviderDashboard/checkEligibility',
-        element: <EligibilityCheck />,
-      },
-      {
-        path: '/loanProviderDashboard/createLoan',
-        element: <LoanCreate />,
-      },
-      {
-        path: '/loanProviderDashboard/loans',
-        element: <Loans />,
-      },
-      {
-        path: '/loanProviderDashboard/notification',
-        element: <LoanProviderNotification />,
+        element: <ProtectedRouteForLoanProvider />,
         children: [
           {
-            index: true,
-            element: (
-              <Navigate
-                to={'/loanProviderDashboard/notification/allNotification'}
-                replace
-              />
-            ),
+            path: '/loanProviderProfile',
+            element: <LoanProviderProfile />,
+            loader: loanProviderProfileDataLoader,
           },
           {
-            path: '/loanProviderDashboard/notification/allNotification',
-            element: <AllNotification />,
+            path: '/loanProviderProfile/edit',
+            element: <LoanProviderProfileEdit />,
+            loader: loanProviderDetailsLoader,
+            action: updateLoanProviderDetailsAction,
+            children: [
+              {
+                index: true,
+                element: <Navigate to='./basic' />,
+              },
+              {
+                path: '/loanProviderProfile/edit/basic',
+                element: <BasicEdit />,
+              },
+              {
+                path: '/loanProviderProfile/edit/address',
+                element: <AddressEdit />,
+              },
+              {
+                path: '/loanProviderProfile/edit/loansHistory',
+                element: <LoanHistory />,
+              },
+            ],
           },
           {
-            path: '/loanProviderDashboard/notification/loanRequestNotification',
-            element: <LoanRequestNotification />,
-          },
-          {
-            path: '/loanProviderDashboard/notification/messageNotification',
-            element: <MessageNotification />,
-          },
-          {
-            path: '/loanProviderDashboard/notification/aggrementNotification',
-            element: <AggrementNotification />,
+            path: '/loanProviderDashboard',
+            element: <LoanProviderDashboard />,
+            children: [
+              {
+                index: true,
+                element: (
+                  <Navigate to={'/loanProviderDashboard/dashboard'} replace />
+                ),
+              },
+              {
+                path: '/loanProviderDashboard/dashboard',
+                element: <Dashboard />,
+              },
+              {
+                path: '/loanProviderDashboard/checkEligibility',
+                element: <EligibilityCheck />,
+              },
+              {
+                path: '/loanProviderDashboard/createLoan',
+                element: <LoanCreate />,
+              },
+              {
+                path: '/loanProviderDashboard/loans',
+                element: <Loans />,
+              },
+              {
+                path: '/loanProviderDashboard/notification',
+                element: <LoanProviderNotification />,
+                children: [
+                  {
+                    index: true,
+                    element: (
+                      <Navigate
+                        to={
+                          '/loanProviderDashboard/notification/allNotification'
+                        }
+                        replace
+                      />
+                    ),
+                  },
+                  {
+                    path: '/loanProviderDashboard/notification/allNotification',
+                    element: <AllNotification />,
+                  },
+                  {
+                    path: '/loanProviderDashboard/notification/loanRequestNotification',
+                    element: <LoanRequestNotification />,
+                  },
+                  {
+                    path: '/loanProviderDashboard/notification/messageNotification',
+                    element: <MessageNotification />,
+                  },
+                  {
+                    path: '/loanProviderDashboard/notification/aggrementNotification',
+                    element: <AggrementNotification />,
+                  },
+                ],
+              },
+            ],
           },
         ],
       },
+      {
+        element: <ProtectedRouteForLoanSeeker />,
+        children: [
+          {
+            path: '/loanSeekerProfile',
+            element: <LoanSeekerProfile />,
+            loader: loadLoanSeekerProfileData,
+          },
+          {
+            path: '/loanSeekerProfile/edit',
+            element: <LoanSeekerProfileEdit />,
+            loader: loanSeekerDetailsLoader,
+            action: updateLoanSeekerDetailsAction,
+            children: [
+              {
+                index: true,
+                element: <Navigate to='./basic' />,
+              },
+              {
+                path: '/loanSeekerProfile/edit/basic',
+                element: <LoanSeekerBasciEdit />,
+              },
+              {
+                path: '/loanSeekerProfile/edit/employmentIncome',
+                element: <LoanSeekerEmploymentAndIncome />,
+              },
+              {
+                path: '/loanSeekerProfile/edit/residentDetails',
+                element: <LoanSeekerResidentDetails />,
+              },
+              {
+                path: '/loanSeekerProfile/edit/loanHistory',
+                element: <LoanSeekerLoanHistory />,
+              },
+            ],
+          },
+          {
+            path: '/loanSeekerDashBoard',
+            element: <LoanSeekerDashboard />,
+            children: [
+              {
+                index: true,
+                element: (
+                  <Navigate to={'/loanSeekerDashBoard/overView'} replace />
+                ),
+              },
+              { path: '/loanSeekerDashBoard/overView', element: <OverView /> },
+              {
+                path: '/loanSeekerDashBoard/checkEligibility',
+                element: <CheckEligibility />,
+              },
+              { path: '/loanSeekerDashBoard/messages', element: <Messages /> },
+              {
+                path: '/loanSeekerDashBoard/uploadDocuments',
+                element: <UploadDocumentPage />,
+              },
+              {
+                path: '/loanSeekerDashBoard/notification',
+                element: <Notification />,
+              },
+            ],
+          },
+          {
+            path: '/loanSearch',
+            element: <LoanSearchPage />,
+          },
+          {
+            path: '/loanSearch/loanPostDetails',
+            element: <LoanPostDetails />,
+          },
+
+          {
+            path: '/afterSuccessfullFormSubmition',
+            element: <PageToDisplayAfterSuccessfulDocSubmitting />,
+          },
+          {
+            path: '/successfulPayment',
+            element: <SuccessfulPaymentPage />,
+          },
+        ],
+      },
+      {
+        path: '/pageNotFound',
+        element: <PageNotFountError />,
+      },
+      {
+        path: '/contactUs',
+        element: <ContactPage />,
+      },
+      {
+        path: '/message',
+        element: <PageToDisplayAfterUserSubmitContactEmailMessage />,
+      },
     ],
-  },
-  {
-    path: '/pageNotFound',
-    element: <PageNotFountError />,
-  },
-  {
-    path: '/contactUs',
-    element: <ContactPage />,
-  },
-  {
-    path: '/message',
-    element: <PageToDisplayAfterUserSubmitContactEmailMessage />,
   },
 ]);
 
@@ -236,7 +284,9 @@ function AppLayout() {
   // const [showProviderProfileEdit, setShowProviderProfileEdit] = useState(false);
   return (
     <Suspense fallback={<PageLoadingAnimation />}>
-      <RouterProvider router={router} />
+      <AuthContext>
+        <RouterProvider router={router} />
+      </AuthContext>
     </Suspense>
   );
 }

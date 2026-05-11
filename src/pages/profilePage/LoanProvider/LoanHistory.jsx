@@ -1,7 +1,9 @@
 import EditFormHeading from './component/EditFormHeading';
 import LoanDetails from './component/LoanDetails';
 import styles from '../LoanSeeker/LoanSeekerLoanHistory.module.css';
+import { useNavigate } from 'react-router-dom';
 function LoanHistory() {
+  const navigate = useNavigate();
   return (
     <div className={styles.loanHistoryContainer}>
       <div className={styles.editPageHeading}>
@@ -25,6 +27,11 @@ function LoanHistory() {
         loanType={'Car loan'}
         loanStatus={'Funded'}
       />
+      <div>
+        <button onClick={() => navigate(-1)} className={styles.backBtn}>
+          Back
+        </button>
+      </div>
     </div>
   );
 }

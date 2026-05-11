@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useContext, useEffect, useState } from 'react';
 import Footer from './components/homeScreenComponents/Footer';
 import HeaderHero from './components/homeScreenComponents/HeaderHero';
 import HomeScreenFifthSection from './components/homeScreenComponents/HomeScreenFifthSection';
@@ -13,6 +13,8 @@ import PasswordResetForm from './components/homeScreenComponents/PasswordResetFo
 import RegisterOptionPage from './components/homeScreenComponents/RegisterOptionPage';
 import LoanProviderRegistrationPage from './components/homeScreenComponents/LoanProviderRegistrationPage';
 import LoanSeekerRegistrationPage from './components/homeScreenComponents/LoanSeekerRegistrationPage';
+import { Navigate, useNavigate } from 'react-router-dom';
+import { AuthenticationContext } from '../authContext/getUseContext';
 function HomePage() {
   const [isLoginVisible, setIsLoginVisible] = useState(false);
   const [isRegistrationPageVisible, setIsRegistrationPageVisible] =
@@ -35,12 +37,13 @@ function HomePage() {
       isRegistrationPageVisible ||
       showRegsitrationOption ||
       showLoanProviderRegistrationPage ||
-      showLoanSeekerRegistrationPage ||
-      makeHeroSectionBlurIFMenuOpen
+      showLoanSeekerRegistrationPage
     ) {
       document.body.style.overflow = 'hidden';
+      setMakeHeroSectionBlurIFMenuOpen(true);
     } else {
       document.body.style.overflow = '';
+      setMakeHeroSectionBlurIFMenuOpen((e) => !e);
     }
   }, [
     isLoginVisible,
@@ -48,8 +51,22 @@ function HomePage() {
     showRegsitrationOption,
     showLoanProviderRegistrationPage,
     showLoanSeekerRegistrationPage,
-    makeHeroSectionBlurIFMenuOpen,
   ]);
+
+  const { isAuthenticated, authority } = useContext(AuthenticationContext);
+  const navigate = useNavigate();
+  useEffect(() => {
+    if (isAuthenticated) {
+      document.cookie = 'auth=true';
+      setIsLoginVisible(false);
+      if (authority == 'loanSeeker') {
+        console.log(
+          'From inside of if block which redirect ot the loanSeekerProfile'
+        );
+        navigate('/loanSeekerProfile');
+      } else navigate('/loanProviderProfile');
+    }
+  }, [isAuthenticated, authority, navigate]);
 
   return (
     <>

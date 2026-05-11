@@ -1,0 +1,63 @@
+.saveCancelBackAndContinueBtn {
+  display: flex;
+  transform: translateY(0);
+  visibility: visible;
+  opacity: 1;
+}
+
+.actualBtntnContainer {
+  padding: 6px 16px;
+  background-color: var(--primaryColor);
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.saveAndContinueNexdBtn {
+  color: white;
+  width: max-content;
+  text-decoration: none;
+}
+
+.cancelAndBackBtn {
+  color: red;
+}
+
+.btnContainer1 {
+  display: flex;
+  align-items: flex-end;
+  margin-right: auto;
+  flex: 2;
+}
+
+.btnContainer2 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  flex: 1;
+  row-gap: 8px;
+}
+
+.btnContainer2 .cancelAndBackBtn {
+  margin-left: auto;
+}
+
+.btnContainer1 button {
+  margin-right: 6px;
+}
+
+.btnContainer2 button {
+  margin-left: 6px;
+}
+
+.hideTheBtn {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+}
+
+.commonStyleToApplyTransitionToBtn {
+  transition: all;
+  transition-duration: 0.5s;
+}

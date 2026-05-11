@@ -157,6 +157,10 @@
   color: var(--primaryColor);
 }
 
+.green {
+  color: var(--primaryColor);
+}
+
 @media screen and (max-width: 390px) {
   .registrationPageContainer {
     width: 320px;

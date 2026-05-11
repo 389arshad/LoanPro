@@ -43,6 +43,78 @@
   display: none;
 }
 
+.editPageHeading {
+  margin-bottom: 10px;
+}
+
+.professionOptioncontainer {
+  margin-bottom: 8px;
+  max-width: fit-content;
+}
+
+.titleContainer {
+  display: flex;
+  align-items: center;
+  border: 1px solid black;
+}
+
+.titleContainer h2 {
+  margin-bottom: 4px;
+  font-size: 20px;
+  font-weight: 500;
+  max-width: fit-content;
+  color: var(--darkGreen);
+}
+
+.titleContainer img {
+  width: 18px;
+  margin-left: 8px;
+}
+
+.commonStyleForDorpDown {
+  border: 1px solid black;
+  max-width: 100%;
+  transition: all;
+  transition-duration: 0.6s;
+}
+
+.hide {
+  overflow: hidden;
+  height: 0;
+}
+
+.transition {
+  height: 57px;
+  overflow: hidden;
+}
+
+.commonStyleForDorpDown ul {
+  list-style: none;
+}
+
+.commonStyleForDorpDown ul li {
+  padding: 4px 8px;
+}
+
+.commonStyleForDorpDown ul li:hover {
+  background-color: var(--primaryColor);
+  color: white;
+}
+
+.commonStyleForDorpDown ul li:first-child {
+  border-bottom: 1px solid black;
+}
+
+.commonStyleForDorpDown ul li:last-child {
+  /* border-bottom: 1px solid black;
+  border-left: 1px solid black;
+  border-right: 1px solid black; */
+}
+
+.activeItem {
+  background-color: var(--primaryColor);
+  color: white;
+}
 .inputFieldAndLabelConatiner {
   display: flex;
   flex-direction: column;
@@ -64,6 +136,34 @@
 
 .inputFieldAndLabelConatiner label {
   color: rgb(59, 58, 58);
+}
+
+.employmentTypeContanier {
+  margin-top: 16px;
+  margin-bottom: 6px;
+}
+
+.employmentTypeContanier h2 {
+  margin-bottom: 4px;
+  font-size: 14px;
+  font-weight: 400;
+  color: rgb(59, 58, 58);
+}
+
+.employmentTypeOptionContainer {
+  display: flex;
+  margin-top: 8px;
+}
+
+.checkBoxInputContainer {
+  margin-left: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.checkBoxInputContainer label {
+  margin-right: 6px;
 }
 
 .bio {

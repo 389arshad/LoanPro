@@ -14,6 +14,18 @@
   display: none;
 }
 
+.menuIcon {
+  display: none;
+}
+
+.loaderPositioning {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 999;
+}
+
 .profileImageAndNameContainer {
   display: flex;
   flex-direction: column;
@@ -30,6 +42,10 @@
   height: 110px;
   border-radius: 50%;
   transform: translateY(-50%);
+  background-color: white;
+  object-fit: cover;
+  object-position: top center;
+  border: 4px solid var(--primaryColor);
   /* margin-top: -18px;
   margin-bottom: 20px; */
 }
@@ -97,6 +113,7 @@
   border-radius: 20px;
   justify-self: flex-start;
   text-transform: capitalize;
+  cursor: pointer;
 }
 
 .btnAndIconContainer {
@@ -114,12 +131,14 @@
   color: var(--darkGreen);
   width: 100%;
   margin-top: 10px;
+  cursor: pointer;
 }
 
 .penIcon {
   width: 24px;
   height: 24px;
   margin-left: 14px;
+  cursor: pointer;
   /* padding: 6px; */
   /* outline: 0.5px solid black; */
   /* border-radius: 100px; */
@@ -242,6 +261,17 @@
   .btn {
     text-align: center;
     width: 100%;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .menuIcon {
+    display: block;
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
   }
 }
 

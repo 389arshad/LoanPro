@@ -1,8 +1,9 @@
-import { NavLink } from 'react-router-dom';
+import { NavLink, useRouteError } from 'react-router-dom';
 import LoanProHeadingAndIcon from '../profilePage/component/LoanProHeadingAndIcon';
-import styles from './PageNotFountError.module.css';
+import styles from './ErrorPage.module.css';
 import BackToHomeBtn from '../commonComponent/BackToHomeBtn';
-function PageNotFountError() {
+function ErrorPage() {
+  const error = useRouteError();
   return (
     <div>
       <div className={styles.topBar}>
@@ -12,8 +13,8 @@ function PageNotFountError() {
         <div className={styles.imgContainer}>
           <img src='/images/pageNotFound.jpg' alt='' />
           <div className={styles.textContainer}>
-            <h3>page not found!</h3>
-            <p>This page is missing, but their is planty more to explore</p>
+            <h3>Something want worng!</h3>
+            <p>{error.statusText || error.message}</p>
             <BackToHomeBtn />
           </div>
         </div>
@@ -22,4 +23,4 @@ function PageNotFountError() {
   );
 }
 
-export default PageNotFountError;
+export default ErrorPage;

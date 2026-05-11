@@ -11,6 +11,7 @@
   height: 40px;
   border-radius: 50%;
   margin-left: 10px;
+  cursor: pointer;
 }
 
 .userProfileDetailsContainer p {

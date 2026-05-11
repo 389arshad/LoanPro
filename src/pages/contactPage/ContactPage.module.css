@@ -133,3 +133,628 @@
   font-weight: 500;
   background-color: var(--darkGreen);
 }
+
+@media screen and (max-width: 1200px) {
+  .topBar {
+    padding: 16px 30px;
+  }
+
+  .contactDetailsContainer {
+    column-gap: 30px;
+    max-width: 900px;
+    margin: 85px auto;
+  }
+
+  .contactUsMessage {
+    width: 350px;
+    margin-right: auto;
+  }
+
+  .contactUsMessage h2 {
+    font-size: 42px;
+  }
+
+  .p1 {
+    font-size: 12px;
+  }
+
+  .p2 {
+    font-size: 12px;
+  }
+
+  .contactUsImg {
+    width: 50%;
+  }
+
+  .iconsContainer img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .contactUSMessageBottomContainer {
+    display: flex;
+    column-gap: 40px;
+  }
+
+  .headPhoneIconContainer h4 {
+    font-size: 16px;
+  }
+
+  .headPhoneIconContainer img {
+    width: 16px;
+    height: 16px;
+    padding: 3px;
+  }
+
+  .contactUsMessageBottomDetails {
+    width: 50%;
+  }
+
+  .contactUsMessageBottomDetails h5 {
+    font-size: 14px;
+  }
+
+  .contactUsMessageBottomDetails p {
+    font-size: 14px;
+  }
+
+  .contactUsForm {
+    padding: 30px;
+  }
+
+  .inputAndLabelContainer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .inputAndLabelContainer label {
+    color: gray;
+  }
+
+  .inputAndLabelContainer input {
+    font-size: 16px;
+    padding: 6px 8px;
+    width: 300px;
+  }
+
+  .inputAndLabelContainer textarea {
+    border-radius: 4px;
+    padding: 8px 6px;
+  }
+
+  .inputAndLabelContainer textarea:focus {
+    outline: 2px solid var(--primaryColor);
+  }
+
+  .btn {
+    width: 100%;
+    padding: 6px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 1030px) {
+  .contactDetailsContainer {
+    column-gap: 30px;
+    max-width: 840px;
+    margin: 85px auto;
+  }
+
+  .contactUsMessage {
+    width: 320px;
+    margin-right: auto;
+  }
+
+  .contactUsMessage h2 {
+    font-size: 38px;
+  }
+
+  .iconsContainer img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .contactUSMessageBottomContainer {
+    display: flex;
+    column-gap: 40px;
+  }
+
+  .headPhoneIconContainer h4 {
+    font-size: 16px;
+  }
+
+  .headPhoneIconContainer img {
+    width: 16px;
+    height: 16px;
+    padding: 3px;
+  }
+
+  .contactUsMessageBottomDetails {
+    width: 50%;
+  }
+
+  .contactUsMessageBottomDetails h5 {
+    font-size: 14px;
+  }
+
+  .contactUsMessageBottomDetails p {
+    font-size: 12px;
+  }
+
+  .contactUsForm {
+    padding: 30px;
+  }
+
+  .inputAndLabelContainer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .inputAndLabelContainer label {
+    color: gray;
+  }
+
+  .inputAndLabelContainer input {
+    font-size: 13px;
+    padding: 6px 8px;
+    width: 280px;
+  }
+
+  .inputAndLabelContainer textarea {
+    border-radius: 4px;
+    padding: 8px 6px;
+  }
+
+  .inputAndLabelContainer textarea:focus {
+    outline: 2px solid var(--primaryColor);
+  }
+
+  .btn {
+    width: 100%;
+    padding: 6px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 960px) {
+  .contactDetailsContainer {
+    column-gap: 30px;
+    max-width: 790px;
+    margin: 85px auto;
+  }
+
+  .contactUsMessage {
+    width: 300px;
+  }
+}
+
+@media screen and (max-width: 870px) {
+  .contactDetailsContainer {
+    column-gap: 30px;
+    max-width: 720px;
+    margin: 75px auto;
+  }
+
+  .contactUsMessage {
+    width: 280px;
+  }
+
+  .contactUsMessage h2 {
+    font-size: 34px;
+  }
+
+  .contactUSMessageBottomContainer {
+    column-gap: 30px;
+  }
+
+  .headPhoneIconContainer h4 {
+    font-size: 16px;
+  }
+
+  .contactUsMessageBottomDetails {
+    width: 50%;
+  }
+
+  .contactUsMessageBottomDetails h5 {
+    font-size: 14px;
+  }
+
+  .contactUsMessageBottomDetails p {
+    font-size: 12px;
+  }
+
+  .contactUsForm {
+    padding: 24px;
+  }
+
+  .inputAndLabelContainer label {
+    color: gray;
+  }
+
+  .inputAndLabelContainer input {
+    font-size: 13px;
+    padding: 6px 8px;
+    width: 260px;
+  }
+
+  .inputAndLabelContainer textarea {
+    border-radius: 4px;
+    padding: 8px 6px;
+  }
+
+  .inputAndLabelContainer textarea:focus {
+    outline: 2px solid var(--primaryColor);
+  }
+
+  .btn {
+    width: 100%;
+    padding: 6px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 820px) {
+  .contactDetailsContainer {
+    column-gap: 30px;
+    max-width: 670px;
+    margin: 65px auto;
+  }
+
+  .contactUsMessage {
+    width: 260px;
+  }
+}
+
+@media screen and (max-width: 770px) {
+  .contactDetailsContainer {
+    column-gap: 30px;
+    max-width: 620px;
+    margin: 65px auto;
+  }
+}
+
+@media screen and (max-width: 690px) {
+  .contactDetailsContainer {
+    display: flex;
+    flex-direction: column;
+    column-gap: 0px;
+    justify-content: center;
+    align-content: center;
+    max-width: fit-content;
+    margin: 40px auto;
+    row-gap: 20px;
+  }
+
+  .contactUsMessage {
+    width: 380px;
+    margin-right: 0;
+  }
+
+  .contactUsMessage h2 {
+    font-size: 42px;
+  }
+
+  .p1 {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  .p2 {
+    color: gray;
+    font-size: 14px;
+    margin-top: 8px;
+  }
+
+  .iconsContainer {
+    column-gap: 12px;
+    margin-top: 22px;
+    margin-bottom: 14px;
+  }
+
+  .contactUsImg {
+    width: 50%;
+  }
+
+  .iconsContainer img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .contactUSMessageBottomContainer {
+    column-gap: 40px;
+  }
+
+  .headPhoneIconContainer {
+    align-items: center;
+    column-gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .headPhoneIconContainer h4 {
+    font-size: 20px;
+  }
+
+  .headPhoneIconContainer img {
+    width: 18px;
+    height: 18px;
+    padding: 3px;
+    border: 1px solid gray;
+    border-radius: 50%;
+  }
+
+  .contactUsMessageBottomDetails {
+    width: 50%;
+  }
+
+  .contactUsMessageBottomDetails h5 {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 8px;
+  }
+
+  .contactUsMessageBottomDetails p {
+    color: gray;
+  }
+
+  .contactUsForm {
+    padding: 40px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.241);
+    border-radius: 10px;
+  }
+
+  .inputAndLabelContainer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .inputAndLabelContainer label {
+    color: gray;
+  }
+
+  .inputAndLabelContainer input {
+    font-size: 16px;
+    padding: 6px 8px;
+    width: 320px;
+  }
+
+  .inputAndLabelContainer textarea {
+    border-radius: 4px;
+    padding: 8px 6px;
+    width: 320px;
+  }
+
+  .btn {
+    padding: 6px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .contactDetailsContainer {
+    margin: 40px auto;
+    row-gap: 30px;
+  }
+
+  .contactUsMessage {
+    width: 380px;
+    margin-right: 0;
+  }
+
+  .contactUsMessage h2 {
+    font-size: 38px;
+  }
+
+  .p1 {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  .p2 {
+    color: gray;
+    font-size: 14px;
+    margin-top: 8px;
+  }
+
+  .iconsContainer {
+    column-gap: 12px;
+    margin-top: 22px;
+    margin-bottom: 14px;
+  }
+
+  .contactUsImg {
+    width: 50%;
+  }
+
+  .iconsContainer img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .contactUSMessageBottomContainer {
+    column-gap: 40px;
+  }
+
+  .headPhoneIconContainer {
+    align-items: center;
+    column-gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .headPhoneIconContainer h4 {
+    font-size: 18px;
+  }
+
+  .headPhoneIconContainer img {
+    width: 18px;
+    height: 18px;
+    padding: 3px;
+  }
+
+  .contactUsMessageBottomDetails {
+    width: 50%;
+  }
+
+  .contactUsMessageBottomDetails h5 {
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 8px;
+  }
+
+  .contactUsForm {
+    padding: 30px;
+  }
+
+  .inputAndLabelContainer {
+    row-gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .inputAndLabelContainer label {
+    color: gray;
+  }
+
+  .inputAndLabelContainer input {
+    font-size: 14px;
+    padding: 6px 8px;
+    width: 320px;
+  }
+
+  .inputAndLabelContainer textarea {
+    border-radius: 4px;
+    padding: 8px 6px;
+    width: 320px;
+  }
+
+  .btn {
+    padding: 6px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .contactDetailsContainer {
+    margin: 40px auto;
+    row-gap: 30px;
+  }
+
+  .contactUsMessage {
+    width: 340px;
+    margin-right: 0;
+  }
+
+  .contactUsMessage h2 {
+    font-size: 34px;
+  }
+
+  .p1 {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  .p2 {
+    font-size: 12px;
+    margin-top: 8px;
+  }
+
+  .iconsContainer {
+    column-gap: 12px;
+    margin-top: 22px;
+    margin-bottom: 14px;
+  }
+
+  .contactUsImg {
+    width: 50%;
+  }
+
+  .iconsContainer img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .contactUSMessageBottomContainer {
+    column-gap: 40px;
+  }
+
+  .headPhoneIconContainer {
+    align-items: center;
+    column-gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .headPhoneIconContainer h4 {
+    font-size: 16px;
+  }
+
+  .headPhoneIconContainer img {
+    width: 16px;
+    height: 16px;
+    padding: 3px;
+  }
+
+  .contactUsMessageBottomDetails {
+    width: 50%;
+  }
+
+  .contactUsMessageBottomDetails h5 {
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 8px;
+  }
+
+  .contactUsForm {
+    padding: 30px;
+  }
+
+  .inputAndLabelContainer {
+    row-gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .inputAndLabelContainer label {
+    color: gray;
+  }
+
+  .inputAndLabelContainer input {
+    font-size: 14px;
+    padding: 6px 8px;
+    width: 100%;
+  }
+
+  .inputAndLabelContainer textarea {
+    border-radius: 4px;
+    padding: 8px 6px;
+    width: 100%;
+  }
+
+  .btn {
+    padding: 5px;
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 390px) {
+  .contactUsMessage {
+    width: 300px;
+  }
+  .contactUsMessage h2 {
+    font-size: 30px;
+  }
+
+  .contactUsForm {
+    padding: 20px;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .contactUsMessage {
+    width: 290px;
+  }
+}

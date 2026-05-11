@@ -71,6 +71,7 @@
   padding: 10px 8px;
   border-radius: 20px;
   margin-right: 10px;
+  cursor: pointer;
 }
 
 .registerbtn {
@@ -78,6 +79,7 @@
   border-radius: 20px;
   background-color: var(--primaryColor);
   color: white;
+  cursor: pointer;
 }
 
 .companyName {

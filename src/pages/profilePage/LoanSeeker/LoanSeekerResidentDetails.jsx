@@ -20,7 +20,7 @@ function LoanSeekerResidentDetails() {
   const submit = useSubmit();
 
   useEffect(() => {
-    if (loanSeekerDetails.loanSeekerAddr)
+    if (loanSeekerDetails.loanSeekerAddr != null)
       setLoanSeekerAddr(loanSeekerDetails.loanSeekerAddr);
   }, [loanSeekerDetails]);
 

@@ -5,6 +5,7 @@ function ProfilePictureEditComponent({
   uploadProfilePicture,
   setIsEditPrfoileComponentEnable,
   profilePictureForProfilePictureEdtiComponent,
+  gender,
 }) {
   const imageInputField = useRef(null);
   const reader = new FileReader();
@@ -31,6 +32,10 @@ function ProfilePictureEditComponent({
       imageInputField.current.src = URL.createObjectURL(
         profilePictureForProfilePictureEdtiComponent
       );
+    } else {
+      gender == 'male'
+        ? (imageInputField.current.src = '/icons/male-profile-icon.png')
+        : (imageInputField.current.src = '/icons/female-profile-icon.png');
     }
   }, [profilePictureForProfilePictureEdtiComponent]);
 
@@ -39,12 +44,7 @@ function ProfilePictureEditComponent({
       className={styles.profileImageEditContainer}
       ref={refForProfilePictureEditcontainer}
     >
-      <img
-        src='/images/user-1.jpg'
-        alt=''
-        className={styles.profilePicture}
-        ref={imageInputField}
-      />
+      <img alt='' className={styles.profilePicture} ref={imageInputField} />
       <input type='file' onChange={setImageToTheImgElement} id='fileInput' />
       <label for='fileInput' className={styles.fileLabel}>
         Browse File

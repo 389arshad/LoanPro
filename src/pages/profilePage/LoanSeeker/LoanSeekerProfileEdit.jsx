@@ -193,6 +193,7 @@ function LoanSeekerProfileEdit() {
             uploadProfilePicture={uploadProfilePicture}
             setIsEditPrfoileComponentEnable={setIsEditPrfoileComponentEnable}
             profilePictureForProfilePictureEdtiComponent={profileImg}
+            gender={loanSeekerDetailsState.gender}
           />
         </div>
       )}

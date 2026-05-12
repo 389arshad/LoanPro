@@ -55,5 +55,6 @@ const loanSeekerProfileImgLoaderFun = async () => {
   } catch (error) {
     if (error.response.status == 400) return error.response;
     if (error.response.status == 500) return error.response;
+    if (error.response.status == 404) return error.response;
   }
 };

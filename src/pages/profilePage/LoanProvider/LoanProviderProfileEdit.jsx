@@ -188,6 +188,7 @@ function LoanProviderProfileEdit() {
             profilePictureForProfilePictureEdtiComponent={
               profilePictureForProfilePictureEdtiComponent
             }
+            gender={loanProviderDetails.gender}
           />
         </div>
       )}

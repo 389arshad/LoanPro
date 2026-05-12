@@ -33,9 +33,11 @@ function ProfilePictureEditComponent({
         profilePictureForProfilePictureEdtiComponent
       );
     } else {
-      gender == 'male'
-        ? (imageInputField.current.src = '/icons/male-profile-icon.png')
-        : (imageInputField.current.src = '/icons/female-profile-icon.png');
+      gender
+        ? gender == 'Male'
+          ? (imageInputField.current.src = '/icons/male-profile-icon.png')
+          : (imageInputField.current.src = '/icons/female-profile-icon.png')
+        : (imageInputField.current.src = '/icons/male-profile-icon.png');
     }
   }, [profilePictureForProfilePictureEdtiComponent]);
 

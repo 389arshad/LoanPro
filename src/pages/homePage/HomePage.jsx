@@ -43,7 +43,7 @@ function HomePage() {
       setMakeHeroSectionBlurIFMenuOpen(true);
     } else {
       document.body.style.overflow = '';
-      setMakeHeroSectionBlurIFMenuOpen((e) => !e);
+      setMakeHeroSectionBlurIFMenuOpen(false);
     }
   }, [
     isLoginVisible,

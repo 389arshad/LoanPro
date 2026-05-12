@@ -230,7 +230,7 @@ function LoanSeekerEmploymentAndIncome() {
                   isEditBtnVisible={isEditBtnVisible}
                   setIsEditBtnVisible={setIsEditBtnVisible}
                   setToggleTheEditEnabled={setToggleTheEditEnabled}
-                  to={'./residentDetails'}
+                  to={'/loanSeekerProfile/edit/residentDetails'}
                 />
               ) : (
                 <SaveCancelBackAndContinueEditBtn
@@ -238,7 +238,7 @@ function LoanSeekerEmploymentAndIncome() {
                   isEditBtnVisible={isEditBtnVisible}
                   setIsEditBtnVisible={setIsEditBtnVisible}
                   setToggleTheEditEnabled={setToggleTheEditEnabled}
-                  to={'./residentDetails'}
+                  to={'/loanSeekerProfile/edit/residentDetails'}
                 />
               )}
             </div>

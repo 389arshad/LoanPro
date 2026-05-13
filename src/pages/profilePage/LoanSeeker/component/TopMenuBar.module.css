@@ -33,6 +33,10 @@
   font-weight: 500;
   text-decoration: none;
   color: var(--darkGreen);
+  display: flex;
+  align-self: stretch;
+  flex-wrap: wrap;
+  align-content: center;
 }
 
 .listContainer ul li:hover:not(:last-child) {

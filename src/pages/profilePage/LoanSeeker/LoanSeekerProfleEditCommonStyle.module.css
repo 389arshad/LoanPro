@@ -10,11 +10,13 @@
   cursor: pointer;
 }
 
-.profileImageResetConatainer img {
+.profileImage {
   width: 54px;
   height: 54px;
   border-radius: 50%;
   margin-right: 14px;
+  object-fit: cover;
+  object-position: top center;
 }
 
 .profileImageResetConatainer button {
@@ -26,11 +28,6 @@
   background-color: white;
   margin-right: 10px;
   text-transform: capitalize;
-}
-.profileImage {
-  object-fit: cover;
-  object-position: top center;
-  border: 3px solid var(--primaryColor);
 }
 .btnContainer {
   display: flex;
@@ -148,6 +145,8 @@
     height: 110px;
     object-fit: cover;
     object-position: top center;
+    border: 3px solid var(--primaryColor);
+    border-radius: 50%;
   }
 
   .btnContainer {

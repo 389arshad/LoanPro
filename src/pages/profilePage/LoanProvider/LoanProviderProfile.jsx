@@ -1,9 +1,4 @@
-import {
-  useLoaderData,
-  useNavigate,
-  useNavigation,
-  useRevalidator,
-} from 'react-router-dom';
+import { useLoaderData, useNavigate, useNavigation } from 'react-router-dom';
 import LoanProHeadingAndIcon from '../component/LoanProHeadingAndIcon';
 import Styles from './LoanProviderProfile.module.css';
 import TopMenuBar from '../LoanSeeker/component/TopMenuBar';
@@ -44,6 +39,12 @@ function LoanProviderProfile() {
         const imgData = URL.createObjectURL(imgFile);
 
         imgRef.current.src = imgData;
+      } else {
+        profileDetailsData.data.gender
+          ? profileDetailsData.data.gender == 'Male'
+            ? (imgRef.current.src = '/icons/male-profile-icon.png')
+            : (imgRef.current.src = '/icons/female-profile-icon.png')
+          : (imgRef.current.src = '/icons/male-profile-icon.png');
       }
     }
   }, [loaderData]);

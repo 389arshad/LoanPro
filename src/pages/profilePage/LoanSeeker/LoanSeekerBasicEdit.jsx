@@ -49,11 +49,13 @@ function LoanSeekerBasicEdit() {
 
       const imgFile = URL.createObjectURL(imgData);
 
-      imgData
-        ? (profileImage.current.src = imgFile)
-        : loanSeekerDetails.gender == 'Male'
-          ? '/icons/male-profile-icon.png'
-          : 'female-profile-icon.png';
+      profileImage.current.src = imgFile;
+    } else {
+      loanSeekerDetails.gender
+        ? loanSeekerDetails.gender == 'Male'
+          ? (profileImage.current.src = '/icons/male-profile-icon.png')
+          : (profileImage.current.src = '/icons/female-profile-icon.png')
+        : (profileImage.current.src = '/icons/male-profile-icon.png');
     }
     if (
       Object.keys(loanSeekerDetails).length !== 0 &&

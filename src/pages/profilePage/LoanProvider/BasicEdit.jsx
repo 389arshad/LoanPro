@@ -2,7 +2,7 @@ import EditFormHeading from './component/EditFormHeading';
 // import styles from './BasicEdit.module.css';
 import styles from '../LoanSeeker/LoanSeekerProfleEditCommonStyle.module.css';
 import TopMenuBar from '../LoanSeeker/component/TopMenuBar';
-import { useContext, useEffect, useRef, useState } from 'react';
+import { useContext, useEffect, useRef } from 'react';
 import { LoanProviderContext } from './loanProviderContextApi';
 import EditAndNextDetailsButtonComponent from '../LoanSeeker/component/EditAndNextDetailsButtonComponent';
 import SaveCancelBackAndContinueEditBtn from '../LoanSeeker/component/SaveCancelBackAndContinueEditBtn';
@@ -19,16 +19,22 @@ function BasicEdit() {
     setIsEditPrfoileComponentEnable,
   } = useContext(LoanProviderContext);
   const gender = ['Male', 'Female', 'Other'];
-  const [selectedGender, setSelectedGender] = useState('');
+  // const [selectedGender, setSelectedGender] = useState('');
   const refForProfilePic = useRef(null);
 
   useEffect(() => {
     if (loanProviderDetails.profilePic) {
-      setSelectedGender(loanProviderDetails.gender);
+      // setSelectedGender(loanProviderDetails.gender);
 
       const pictureData = URL.createObjectURL(loanProviderDetails.profilePic);
 
       refForProfilePic.current.src = pictureData;
+    } else {
+      loanProviderDetails.gender
+        ? loanProviderDetails.gender == 'Male'
+          ? (refForProfilePic.current.src = '/icons/male-profile-icon.png')
+          : (refForProfilePic.current.src = '/icons/female-profile-icon.png')
+        : (refForProfilePic.current.src = '/icons/male-profile-icon.png');
     }
   }, [loanProviderDetails]);
 
@@ -50,7 +56,6 @@ function BasicEdit() {
           </div>
           <div className={styles.profileImageResetConatainer}>
             <img
-              src='/images/user-2.jpg'
               alt=''
               className={styles.profileImage}
               ref={refForProfilePic}

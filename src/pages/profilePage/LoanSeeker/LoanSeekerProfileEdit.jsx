@@ -82,6 +82,7 @@ function LoanSeekerProfileEdit() {
   useEffect(() => {
     const { fetchedLoanSeekerDetails, profileImageResponse } =
       loanSeekerFetchedData;
+    console.log(fetchedLoanSeekerDetails, profileImageResponse);
     if (fetchedLoanSeekerDetails?.status == 200) {
       dispatch({
         type: 'setInitialData',

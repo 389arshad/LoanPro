@@ -29,6 +29,7 @@ function LoanProviderProfile() {
     if (Object.keys(loaderData).length > 0) {
       const { profileDetailsData, profilePicData } = loaderData;
 
+      console.log(profileDetailsData, profilePicData);
       if (profileDetailsData.status == 200) {
         setLoanProviderDetails(profileDetailsData.data);
       }

@@ -44,7 +44,7 @@ function LoanSeekerProfile() {
           position: 'top-center',
           autoClose: 3000,
         });
-      else if (profileImageResponse?.status == 404) {
+      if (!profileImageResponse) {
         profileDataResponse.data.gender
           ? profileDataResponse.data.gender == 'Male'
             ? (profilePicRef.current.src = '/icons/male-profile-icon.png')

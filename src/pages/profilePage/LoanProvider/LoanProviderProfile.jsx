@@ -30,11 +30,11 @@ function LoanProviderProfile() {
       const { profileDetailsData, profilePicData } = loaderData;
 
       console.log(profileDetailsData, profilePicData);
-      if (profileDetailsData.status == 200) {
+      if (profileDetailsData?.status == 200) {
         setLoanProviderDetails(profileDetailsData.data);
       }
 
-      if (profilePicData.status == 200) {
+      if (profilePicData?.status == 200) {
         const imgFile = profilePicData.data;
 
         const imgData = URL.createObjectURL(imgFile);

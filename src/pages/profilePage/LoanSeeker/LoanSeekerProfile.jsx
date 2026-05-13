@@ -20,7 +20,7 @@ function LoanSeekerProfile() {
     if (loaderData) {
       const { profileDataResponse, profileImageResponse } = loaderData;
 
-      console.log(profileDataResponse, profileImageResponse);
+      console.log(profileDataResponse, profileImageResponse?.status);
 
       if (profileDataResponse?.status == 200)
         setProfileData(profileDataResponse.data);
@@ -44,7 +44,7 @@ function LoanSeekerProfile() {
           position: 'top-center',
           autoClose: 3000,
         });
-      if (!profileImageResponse) {
+      else if (profileImageResponse?.status == 404) {
         profileDataResponse.data.gender
           ? profileDataResponse.data.gender == 'Male'
             ? (profilePicRef.current.src = '/icons/male-profile-icon.png')

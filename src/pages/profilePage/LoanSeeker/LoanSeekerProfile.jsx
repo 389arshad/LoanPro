@@ -22,29 +22,29 @@ function LoanSeekerProfile() {
 
       console.log(profileDataResponse, profileImageResponse);
 
-      if (profileDataResponse.status == 200)
+      if (profileDataResponse?.status == 200)
         setProfileData(profileDataResponse.data);
-      else if (profileDataResponse.status == 400)
+      else if (profileDataResponse?.status == 400)
         toast.error('There is some problem occure', {
           position: 'top-center',
           autoClose: 3000,
         });
 
-      if (profileImageResponse.status == 200) {
+      if (profileImageResponse?.status == 200) {
         const imgData = profileImageResponse.data;
 
         const imgAsUrl = URL.createObjectURL(imgData);
 
         profilePicRef.current.src = imgAsUrl;
       } else if (
-        profileDataResponse.status == 400 ||
-        profileDataResponse.status == 500
+        profileDataResponse?.status == 400 ||
+        profileDataResponse?.status == 500
       )
         toast.error(profileImageResponse.data.message, {
           position: 'top-center',
           autoClose: 3000,
         });
-      else if (profileImageResponse.status == 404) {
+      else if (profileImageResponse?.status == 404) {
         profileDataResponse.data.gender
           ? profileDataResponse.data.gender == 'Male'
             ? (profilePicRef.current.src = '/icons/male-profile-icon.png')

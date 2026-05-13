@@ -90,7 +90,7 @@ function LoanSeekerProfileEdit() {
       });
     }
 
-    if (profileImageResponse.status == 200) {
+    if (profileImageResponse?.status == 200) {
       setProfileImg(profileImageResponse.data);
       setValueInLoanSeekerBasicDetailsAction(
         profileImageResponse.data,

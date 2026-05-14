@@ -51,6 +51,14 @@ function LoanSeekerProfile() {
             : (profilePicRef.current.src = '/icons/female-profile-icon.png')
           : (profilePicRef.current.src = '/icons/male-profile-icon.png');
       }
+
+      if (!profilePicRef.current.src) {
+        profileDataResponse.data.gender
+          ? profileDataResponse.data.gender == 'Male'
+            ? (profilePicRef.current.src = '/icons/male-profile-icon.png')
+            : (profilePicRef.current.src = '/icons/female-profile-icon.png')
+          : (profilePicRef.current.src = '/icons/male-profile-icon.png');
+      }
     }
   }, [loaderData]);
 

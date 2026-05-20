@@ -226,8 +226,7 @@ function OverView() {
                 <h4>Recent Message</h4>
                 <img src='/icons/right-arrow.png' alt='' />
               </div>
-              <MessageDetailsContainer />
-              <MessageDetailsContainer />
+             <MessageDetailsContainer/>
             </div>
           </div>
         </div>

@@ -203,7 +203,6 @@ function LoanSeekerProfileEdit() {
           <LoanSeekerMenu
             role={'loanSeeker'}
             setIsMenuOpen={setIsMenuOpen}
-            setIsMenuOpen={setIsMenuOpen}
             profileLink={'/loanSeekerProfile'}
             dashboardLink={'/loanSeekerDashBoard'}
             checkEligibility={'/loanSeekerDashBoard/checkEligibility'}

@@ -2,8 +2,8 @@ import axios from 'axios';
 import { toast } from 'react-toastify';
 
 const instance = axios.create({
-  baseURL: 'https://helpful-gentleness-production-ebe8.up.railway.app',
-  // baseURL: 'http://localhost:8082',
+  // baseURL: 'https://helpful-gentleness-production-ebe8.up.railway.app',
+  baseURL: 'http://localhost:8082',
 });
 
 instance.interceptors.request.use(
@@ -44,6 +44,7 @@ instance.interceptors.response.use(
 
       setTimeout(() => {
         // clear auth data
+        document.cookie = 'auth=; expires=Thu, 01 Jan 1970 00:00:00 UTC;';
         localStorage.clear();
         window.location.href = '/';
       }, 3000);

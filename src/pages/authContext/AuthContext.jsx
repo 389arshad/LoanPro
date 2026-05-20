@@ -83,7 +83,8 @@ export default function AuthContext({ children }) {
   };
 
   const logutAction = function () {
-    document.cookie = 'auth=true; Max-Age=0';
+    // document.cookie = 'auth=true; Max-Age=0';
+    document.cookie = 'auth=; expires=Thu, 01 Jan 1970 00:00:00 UTC;';
     dispatcher({ type: LOGUT });
   };
 

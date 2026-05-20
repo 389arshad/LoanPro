@@ -4,6 +4,7 @@ import { AuthenticationContext } from '../../authContext/getUseContext';
 
 export async function loanSeekerDetailsLoader() {
   const isAuthenticated = localStorage.getItem('isAuthenticated');
+  console.log(isAuthenticated);
   if (!isAuthenticated) throw redirect('/');
 
   const fetchedLoanSeekerDetails = await loanSeekerDetailsFetcher();
